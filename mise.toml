@@ -1,0 +1,5 @@
+[tasks."zola:watch"]
+run = "zola serve"
+
+[tasks.dev]
+run = "zola serve"

@@ -1,0 +1,17 @@
+<header>
+  <a href="{{ config.base_url }}" class="banner">
+    <img src="/main-xl.webp" alt="{{ config.title }}" />
+  </a>
+  <nav>
+    <div class="nav-links">
+      {% set section = get_section(path="blog/_index.md") %} {% for link in
+      config.extra.nav %}
+      <span><a href="{{ get_url(path=link.url) }}">{{ link.name }}</a></span>
+      {% endfor %}
+    </div>
+    <div id="now"></div>
+  </nav>
+  <div class="gp-network">
+    <img src="/gpnetwork.webp" />
+  </div>
+</header>

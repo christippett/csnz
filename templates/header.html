@@ -4,9 +4,11 @@
   </a>
   <nav>
     <div class="nav-links">
-      {% set section = get_section(path="blog/_index.md") %} {% for link in
-      config.extra.nav %}
-      <span><a href="{{ get_url(path=link.url) }}">{{ link.name }}</a></span>
+      {% for link in config.extra.nav %}
+      <a
+        href="{{ get_url(path=link.url) }}"
+        {% if current_path is defined and current_path is starting_with(pat=link.url) %}class="active"{% endif %}
+      >{{ link.name }}</a>
       {% endfor %}
     </div>
     <div id="now"></div>

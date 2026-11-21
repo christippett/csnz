@@ -1,11 +1,18 @@
 {% extends "base.html" %} {% block content %}
-<h1 class="title">{{ section.title }}</h1>
-{% if section.pages | length > 0 %}
-<ul>
-  <!-- If you are using pagination, section.pages will be empty.
-       You need to use the paginator object -->
-  {% for page in section.pages %}
-  <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
-  {% endfor %}
-</ul>
-{% endif %} {{section.content|safe}} {% endblock content %}
+<section class="post">
+  <div class="post-date-bar">{{ section.title }}</div>
+  <div class="post-body">
+    {% if section.description %}
+    <p>{{ section.description }}</p>
+    {% endif %} {% if section.pages | length > 0 %}
+    <ul>
+      <!-- If you are using pagination, section.pages will be empty.
+           You need to use the paginator object -->
+      {% for page in section.pages %}
+      <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+      {% endfor %}
+    </ul>
+    {% endif %} {{ section.content | safe }}
+  </div>
+</section>
+{% endblock content %}

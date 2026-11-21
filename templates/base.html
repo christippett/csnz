@@ -12,7 +12,11 @@
     <div class="layout">
       {% include "sidebar.html" %}
       <main class="content">
-        {% block content %} {% endblock content %}
+        <div class="content-main">
+          {% block content %} {% endblock content %}
+        </div>
+        {% block rightbar %}{% include "soapbox-sidebar.html" %}{% endblock
+        rightbar %}
       </main>
     </div>
     {% include "footer.html" %}

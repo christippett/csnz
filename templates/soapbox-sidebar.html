@@ -1,0 +1,20 @@
+{% set soapbox = get_section(path="soapbox/_index.md") %}
+<aside class="rightbar">
+  <div class="rightbar-header">
+    <a href="{{ soapbox.permalink }}">SOAPBOX</a>
+  </div>
+  <div class="rightbar-body">
+    {% for item in soapbox.pages %}
+    <div class="soapbox-item">
+      <a class="soapbox-title" href="{{ item.permalink }}">{{ item.title }}</a>
+      <div class="soapbox-meta">
+        {% if item.authors %}by {{ item.authors | first }}, {% endif %}{{
+        item.date | date(format="%e %b %Y", timezone="Pacific/Auckland") }}
+      </div>
+    </div>
+    {% endfor %}
+    <div class="soapbox-more">
+      <a href="{{ soapbox.permalink }}">More Soapbox &raquo;</a>
+    </div>
+  </div>
+</aside>

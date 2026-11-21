@@ -1,4 +1,9 @@
 {% extends "base.html" %} {% block content %}
-<h1 class="title">This is my blog made with Zola.</h1>
-<p><a href="{{ get_url(path='@/blog/_index.md') }}">Posts</a>.</p>
+<section class="post">
+  <div class="post-date-bar">Counter-Strike NZ: <strong>News</strong></div>
+  <div class="post-body">
+    <h1 class="post-title">This is my blog made with Zola.</h1>
+    <p><a href="{{ get_url(path='@/blog/_index.md') }}">Posts</a>.</p>
+  </div>
+</section>
 {% endblock content %}

@@ -2,6 +2,9 @@
 title = "Steam update news: de_port sneak peek"
 date = 2005-04-24T23:34:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-04"]
 +++
 
 **Valve writes:**  

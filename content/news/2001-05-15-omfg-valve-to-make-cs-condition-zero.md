@@ -2,6 +2,9 @@
 title = "OMFG! Valve to make CS: Condition Zero"
 date = 2001-05-15T18:49:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-05"]
 +++
 
 [![Counter-Strike: Condition Zero](/images/news/d68d3fee4c12.jpg)](http://www.cstrike.co.nz/image.php?image=/images/news/cscz-cgw.jpg&desc=Computer+Gaming+World+-+Counter-Strike:+Condition+Zero) Whoa! Apparently Valve have decided to create a new stand-alone Counter-Strike game titled **Counter-Strike: Condition Zero** . The new game will feature 8 new weapons, 16 new maps and **32 single player missions** . Computer Games World magazine have an exclusive feature about CSCZ in their next issue:

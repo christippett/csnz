@@ -2,6 +2,9 @@
 title = "ESWC USA Begun"
 date = 2004-06-13T13:29:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **Cease writes:**  

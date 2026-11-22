@@ -2,6 +2,9 @@
 title = "Half-Life 2 rated R16"
 date = 2004-11-10T17:38:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-11"]
 +++
 
 The New Zealand Office of Film and Literature Classification today rated the highly anticipated first-person shooter [Half-Life 2](http://www.gpstore.co.nz/Search/?a=games&q=%40%22Half-Life+2%22) in preparation for the game's release next week. As expected, the OFLC restricted the game to players aged 16 years and over.

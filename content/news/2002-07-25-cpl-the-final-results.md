@@ -2,6 +2,9 @@
 title = "CPL: the final results..."
 date = 2002-07-25T09:31:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 * SK.sca over esu 13-2  

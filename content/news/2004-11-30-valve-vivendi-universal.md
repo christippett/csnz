@@ -2,6 +2,9 @@
 title = "Valve > Vivendi Universal"
 date = 2004-11-30T19:24:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-11"]
 +++
 
 Valve has recently announced the verdict of their court case against Vivendi Universal over the Cyber Caf Rights infringement suit.  

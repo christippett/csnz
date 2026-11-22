@@ -2,6 +2,9 @@
 title = "The 3 top CSers? Interviews with Ksharp, HeatoN & Potti"
 date = 2003-07-24T01:23:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-07"]
 +++
 
 **3D|Ksharp**  

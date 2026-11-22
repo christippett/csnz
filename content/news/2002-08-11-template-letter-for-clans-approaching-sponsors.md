@@ -2,6 +2,9 @@
 title = "Template Letter For Clans Approaching Sponsors"
 date = 2002-08-11T14:21:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-08"]
 +++
 
 Paul ( [Nocturne](http://www.nocuk.org/) ) has provided a ' [template letter](http://www.ukterrorist.com/articles/sponsorletter/) ' for clans wishing to approach corporate sponsors:  

@@ -2,6 +2,9 @@
 title = "de_clan1_mill"
 date = 2003-03-05T11:13:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 The de_clan1_mill CPL map is coming up in week 8 of the MGL, so be sure to download it if you haven't already. Grab it here:  

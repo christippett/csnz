@@ -2,6 +2,9 @@
 title = "Winning maps and Source games update available now"
 date = 2005-04-14T14:58:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-04"]
 +++
 
 **Valve writes:**  

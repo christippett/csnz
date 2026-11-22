@@ -2,6 +2,9 @@
 title = "HLTV and Voice Tech"
 date = 2001-07-06T11:45:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-07"]
 +++
 
 [![CS1.3 Scoreboard](/images/news/818a24b1d278.gif)](http://www.cstrike.co.nz/image.php?image=/images/news/cs13scoreboard.jpg&desc=HLTV+spectator+mode+and+voice+comms+in+action) Here's a screenshot of the HLTV spectator mode and voice comm tech in action. As you can see it is possible to mute players from the scoreboard by clicking an icon with the mouse (I presume).

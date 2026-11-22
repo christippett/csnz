@@ -2,6 +2,9 @@
 title = "Counter-Strike Update Today"
 date = 2004-01-15T12:08:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-01"]
 +++
 
 From Valve's Greg Coomer at the Steam [web site](http://www.steampowered.com/index.php?area=news&id=107411453794034800) :  

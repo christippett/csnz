@@ -2,6 +2,9 @@
 title = "CS:S Beta, Steam Client Update Released"
 date = 2004-08-20T14:59:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

@@ -2,6 +2,9 @@
 title = "New design up!!!"
 date = 2000-06-21T23:10:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-06"]
 +++
 
 I'm guessing you have already noticed the new design is up.

@@ -2,6 +2,9 @@
 title = "Ooh - new model"
 date = 2001-05-21T18:02:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-05"]
 +++
 
 Local modeller M|N|ON is working on another awesome new gun model, [check it out here](http://bb.cs-skins.net/bbcgi/ultimatebb.cgi?ubb=get_topic&f=7&t=000818) .

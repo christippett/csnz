@@ -2,6 +2,9 @@
 title = "Day of Defeat Released"
 date = 2001-01-13T16:28:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-01"]
 +++
 
 This mod looks mighty fine, check out Smokly's previous post about it below.

@@ -2,6 +2,9 @@
 title = "MGL Interviews"
 date = 2006-02-26T16:42:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-02"]
 +++
 
 MGL Premier League is just around the corner and Intangible and hylight have been busy interviewing Team Leaders for the MGL Premier League,

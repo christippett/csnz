@@ -2,6 +2,9 @@
 title = "Leaked CS 1.7 changelog..."
 date = 2002-06-25T12:21:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-06"]
 +++
 
 Thought y'all might enjoy this one. Believe it or not, somebody from Valve has leaked the spec for CS 1.7 already. List of changes include:  

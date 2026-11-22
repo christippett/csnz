@@ -2,6 +2,9 @@
 title = "zEx and eoLithic Movies"
 date = 2003-10-10T02:44:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 **zEx Movie**  

@@ -2,6 +2,9 @@
 title = "Half-Life 2 Previews"
 date = 2003-05-09T16:58:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-05"]
 +++
 
 Half-Life 2 currently has a release date of 30th September 2003.  

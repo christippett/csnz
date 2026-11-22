@@ -2,6 +2,9 @@
 title = "dkt join the rank of zEx"
 date = 2004-05-17T10:27:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **daemon.evo writes:**  

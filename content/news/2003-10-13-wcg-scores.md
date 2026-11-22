@@ -2,6 +2,9 @@
 title = "WCG Scores"
 date = 2003-10-13T17:39:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 WCG Grand Final Full League Tournament Results, Groups A-D (courtesy of [GotFrag](http://www.gotfrag.com/) ):

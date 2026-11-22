@@ -2,6 +2,9 @@
 title = "Retro CS Version 2.1"
 date = 2002-07-04T16:13:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 Man these guys are quick (too quick?!).  

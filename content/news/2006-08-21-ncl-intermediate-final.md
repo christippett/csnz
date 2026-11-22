@@ -2,6 +2,9 @@
 title = "NCL Intermediate FINAL"
 date = 2006-08-21T18:00:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-08"]
 +++
 
 *WHEN:* Tuesday 22nd

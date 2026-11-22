@@ -2,6 +2,9 @@
 title = "FN Five-Seven shots"
 date = 2000-10-10T17:16:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 Bit slow posting this one... sorry. :P

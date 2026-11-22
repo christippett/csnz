@@ -2,6 +2,9 @@
 title = "HL Crash Bug Fix"
 date = 2000-10-24T23:51:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 From [ozcstrike.com](http://www.ozcstrike.com/) :

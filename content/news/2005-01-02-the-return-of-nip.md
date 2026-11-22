@@ -2,6 +2,9 @@
 title = "The Return of NiP!"
 date = 2005-01-02T13:11:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-01"]
 +++
 
 **Cease writes:**  

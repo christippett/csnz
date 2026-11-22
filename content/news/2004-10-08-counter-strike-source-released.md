@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source Released"
 date = 2004-10-08T09:28:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-10"]
 +++
 
 As promised, Valve Software has released the final version of *Counter-Strike: Source* this morning and is offering *Half-Life 2* for sale through Steam.  

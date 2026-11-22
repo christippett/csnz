@@ -2,6 +2,9 @@
 title = "Interview Time"
 date = 2003-03-07T17:18:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 ryder provides more MGL interview goodies:  

@@ -2,6 +2,9 @@
 title = "Reality Match Schedule, HLTV Coverage"
 date = 2002-10-30T02:15:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 ***Updated:** The match times are one hour earlier than previously stated.*  

@@ -2,6 +2,9 @@
 title = "4x4 Competition results"
 date = 2000-11-26T17:19:00+13:00
 authors = ["Smokly"]
+
+[taxonomies]
+archive = ["2000-11"]
 +++
 
 Today the 4x4 comp went ahead again for cs and i'd thought you's would like to know the results, well here they are.

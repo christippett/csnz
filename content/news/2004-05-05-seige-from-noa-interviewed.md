@@ -2,6 +2,9 @@
 title = "Seige from NoA Interviewed"
 date = 2004-05-05T15:35:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 Cease writes:

@@ -2,6 +2,9 @@
 title = "Smaller mappack"
 date = 2001-02-13T23:14:00+13:00
 authors = ["RzA"]
+
+[taxonomies]
+archive = ["2001-02"]
 +++
 
 There is a new revised version of the mappack available, it has been shortened to :  

@@ -2,6 +2,9 @@
 title = "ShaGrath interviews Midway about CS-Pro Mode"
 date = 2004-05-31T17:20:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **Lemming writes:**  

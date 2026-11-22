@@ -2,6 +2,9 @@
 title = "National ranking system finalised for WCG PC qualifiers"
 date = 2005-04-23T02:37:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-04"]
 +++
 
 With the announcement of final rules for World Cyber Games titles for 2005 this week, New Zealand's national PC ranking points system has been finalised ahead of the completion of the first WCG PC LAN for the season.

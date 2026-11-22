@@ -2,6 +2,9 @@
 title = "Got Games Invite CS Source Comp"
 date = 2006-05-31T16:00:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-05"]
 +++
 
 Got Games is holding a online Invite CS Source Comp.

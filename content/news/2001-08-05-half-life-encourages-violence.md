@@ -2,6 +2,9 @@
 title = "Half-Life Encourages Violence?"
 date = 2001-08-05T12:55:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-08"]
 +++
 
 The Australian Herald Sun has published an article which claims Half-Life "rewards players for killing security guards" and describes it as a "violent and bloodthirsty game".

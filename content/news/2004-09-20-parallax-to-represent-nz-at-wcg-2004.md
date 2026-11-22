@@ -2,6 +2,9 @@
 title = "Parallax To Represent NZ at WCG 2004"
 date = 2004-09-20T17:16:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 The [World Cyber Games 2004 New Zealand Preliminary](http://www.worldcybergames.co.nz/) wound up last night with last year's winners Parallax (px) again scoring the champion title after a convincing victory over second place contenders Against the Odds (aTo).

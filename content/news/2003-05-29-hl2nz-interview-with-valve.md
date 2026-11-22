@@ -2,6 +2,9 @@
 title = "HL2NZ Interview with Valve!"
 date = 2003-05-29T12:25:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-05"]
 +++
 
 Half-Life 2 is coming 30th September, and Valve have agreed to do an interview about the game with CSNZ's new sister-site [HL2NZ](http://www.hl2.co.nz/) - and they're taking suggestions from the community for what questions to ask.

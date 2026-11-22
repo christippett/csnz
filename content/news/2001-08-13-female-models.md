@@ -2,6 +2,9 @@
 title = "Female Models!"
 date = 2001-08-13T18:04:00+12:00
 authors = ["Camel"]
+
+[taxonomies]
+archive = ["2001-08"]
 +++
 
 In my travels I found some very good looking *cough* female models.

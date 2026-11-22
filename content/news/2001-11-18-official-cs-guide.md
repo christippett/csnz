@@ -2,6 +2,9 @@
 title = "Official CS Guide"
 date = 2001-11-18T14:40:00+13:00
 authors = ["Monza"]
+
+[taxonomies]
+archive = ["2001-11"]
 +++
 
 One of the best clans in the U.S. has released a book, detailing all their strats and tricks. This email explains it all:

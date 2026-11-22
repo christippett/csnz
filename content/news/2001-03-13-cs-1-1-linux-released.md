@@ -2,6 +2,9 @@
 title = "CS 1.1 Linux released"
 date = 2001-03-13T11:25:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-03"]
 +++
 
 Copied straight from [The Offical Counter-Strike Homepage](http://www.counter-strike.net/) :

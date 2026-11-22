@@ -2,6 +2,9 @@
 title = "More CS: Condition Zero"
 date = 2001-06-23T13:21:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-06"]
 +++
 
 [Prime Meridian](http://www.pmind.com/source/) have a new [preview](http://www.pmind.com/source/previews/preview002.shtml) up of the upcoming **Counter-Strike: Condition Zero** . And it's looking damn cool.

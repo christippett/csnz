@@ -2,6 +2,9 @@
 title = "Front Line Force"
 date = 2000-11-20T22:49:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-11"]
 +++
 
 New Half-Life mod [Front Line Force](http://www.frontlineforce.com/) ... very nice.

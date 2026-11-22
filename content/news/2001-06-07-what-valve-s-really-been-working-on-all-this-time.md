@@ -2,6 +2,9 @@
 title = "What Valve's *really* been working on all this time!"
 date = 2001-06-07T23:30:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-06"]
 +++
 
 [![](/images/news/65c4537c0290.jpg)](http://www.cstrike.co.nz/image.php?image=/images/news/dmc_1.jpg&desc=Recognise+this?) OMG! I'll get straight to the point. Valve are making **Quake for Half-Life** . It will be a free HL mod, and Valve are calling it **Deathmatch Classic** (DMC).

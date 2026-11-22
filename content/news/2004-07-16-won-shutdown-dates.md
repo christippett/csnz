@@ -2,6 +2,9 @@
 title = "WON Shutdown Dates"
 date = 2004-07-16T11:18:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 Latest news over at [SteamPowered](http://www.steampowered.com/) says that WON authentication servers will begin shutting down July 16th.  

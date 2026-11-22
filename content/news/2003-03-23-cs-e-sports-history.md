@@ -2,6 +2,9 @@
 title = "CS e-sports History"
 date = 2003-03-23T18:21:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 [xredebility](http://www.sogamed.com/member.php?id=30322) has released a day-by-day [record of 'major' CS events](http://koti.mbnet.fi/xre/history.html) :

@@ -2,6 +2,9 @@
 title = "[MGL] Summer Season 2003: Tuesday 9 December - Playoffs"
 date = 2003-12-09T00:15:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-12"]
 +++
 
 Tonight's [MGL](http://www.mgleague.co.nz/) CS games are as follows:

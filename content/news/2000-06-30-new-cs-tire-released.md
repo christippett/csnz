@@ -2,6 +2,9 @@
 title = "New cs_tire Released"
 date = 2000-06-30T20:35:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-06"]
 +++
 
 Respected mapper Davej (creator of de_dust and de_cbble) has released the long awaited new version of cs_tire (a map which was included with CS until ver 6.x).

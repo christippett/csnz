@@ -2,6 +2,9 @@
 title = "NZ UTR CS Clan Ladder"
 date = 2000-09-02T12:48:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-09"]
 +++
 
 Posted by Kileman:

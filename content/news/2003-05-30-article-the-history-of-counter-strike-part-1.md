@@ -2,6 +2,9 @@
 title = "Article: The History of Counter-Strike: Part 1"
 date = 2003-05-30T08:24:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-05"]
 +++
 
 [This article](http://www.cscentral.com/features/articles/history/index02.php) attempts humour and could have done with a bit more editing, but there's some entertaining parts to it.

@@ -2,6 +2,9 @@
 title = "ESWC TSG vs NoA Match breakdown"
 date = 2004-07-13T00:01:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 Over at [Gotfrag](http://www.gotfrag.com/) , Ben Chan has broken down the ESWC 2004 match between TSG and NoA where TSG came out on top, even though they lost to NoA at the ESWC USA Finals.  

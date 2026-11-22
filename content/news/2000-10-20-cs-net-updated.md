@@ -2,6 +2,9 @@
 title = "CS.net updated"
 date = 2000-10-20T19:40:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 CS.net has been updated with pictures of a new map that will be in Counter-Strike V1.0 called cs_thunder.

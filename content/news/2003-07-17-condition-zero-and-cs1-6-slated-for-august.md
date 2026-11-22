@@ -2,6 +2,9 @@
 title = "Condition Zero and CS1.6 slated for August"
 date = 2003-07-17T19:09:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-07"]
 +++
 
 [Word](http://www.gameplanet.co.nz/mag.dyn/News/5727.html) from the local distributors is to expect [Counter-Strike: Condition Zero](http://www.gpstore.co.nz/product.x?id=1456490&ref=gpnews) next month, around August 18th. Sierra are confident there will be no more delays, and with Half-Life 2 due September/October it's clear they want Condition Zero out the door before then.

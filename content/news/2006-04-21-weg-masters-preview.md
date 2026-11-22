@@ -2,6 +2,9 @@
 title = "WEG Masters Preview"
 date = 2006-04-21T20:26:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-04"]
 +++
 
 After a couple weeks of delays and postponements, WEG is set to start tonight at 11:00PM NZ time. Here is a quick run-down of the teams at attendance for the Counter-Strike tournament.

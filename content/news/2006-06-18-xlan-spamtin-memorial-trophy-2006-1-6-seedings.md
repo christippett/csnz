@@ -2,6 +2,9 @@
 title = "Xlan Spamtin Memorial Trophy 2006 1.6 Seedings"
 date = 2006-06-18T19:17:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-06"]
 +++
 
 **WCG New Zealand Qualifier**  

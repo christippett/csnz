@@ -2,6 +2,9 @@
 title = "Condition Zero v1.2"
 date = 2004-06-03T13:16:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **Alfred writes:**  

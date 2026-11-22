@@ -2,6 +2,9 @@
 title = "SK came as they were"
 date = 2004-05-17T20:28:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **daemon.evo writes:**  

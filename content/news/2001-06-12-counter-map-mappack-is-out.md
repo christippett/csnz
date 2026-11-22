@@ -2,6 +2,9 @@
 title = "Counter-Map mappack is out!"
 date = 2001-06-12T23:30:00+12:00
 authors = ["RzA"]
+
+[taxonomies]
+archive = ["2001-06"]
 +++
 
 *f33r the leet cut and paste sytlez*  

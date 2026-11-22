@@ -2,6 +2,9 @@
 title = "CPL Progress Update"
 date = 2004-07-31T16:05:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 Well, the 2nd round of the Winners Bracket has been played, and the results are like this.  

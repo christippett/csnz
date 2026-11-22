@@ -2,6 +2,9 @@
 title = "SIGMA opens South Island WCG qualifier registrations"
 date = 2005-02-22T15:41:00+13:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-02"]
 +++
 
 The [South Island Gaming and Multiplayer Association](http://www.sigma.net.nz/) has opened registrations for its South Island World Cyber Games qualifying tournaments in Christchurch and Dunedin.

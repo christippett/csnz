@@ -2,6 +2,9 @@
 title = "New Zealand World Cyber Games Qualifier 2004"
 date = 2004-09-16T15:38:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 With the New Zealand World Cyber Games Qualifier just around the corner, teams have been preparing for what looks to be an amazing and exciting tournament weekend. With parallax looking to defend their NZWCG title, they have some tough competition this year coming from the likes of Ultra and aTo (Against The Odds). Sadly though, we are to see no defiance this year, but many of their players will still be competing in separate teams.  

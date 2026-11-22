@@ -2,6 +2,9 @@
 title = "WCG NZ 2003 Qualifier - Saturday 20th Sept."
 date = 2003-09-20T02:16:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 ![WCG2003mascot.jpeg](/images/news/2963af793ff5.jpg) The [WCG 2003 New Zealand Qualifier](http://www.worldcybergames.co.nz/) runs from 19th September to 21st September.

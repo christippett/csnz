@@ -2,6 +2,9 @@
 title = "CPL Announced 2006 World Season"
 date = 2006-08-01T19:13:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-08"]
 +++
 
 <u>The CPL</u>  

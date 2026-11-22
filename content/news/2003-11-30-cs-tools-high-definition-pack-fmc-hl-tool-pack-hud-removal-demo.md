@@ -2,6 +2,9 @@
 title = "CS Tools: High Definition Pack, FMC HL Tool Pack, HUD Removal & Demo Fix"
 date = 2003-11-30T16:13:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-11"]
 +++
 
 **CS High Definition Pack v1.6**  

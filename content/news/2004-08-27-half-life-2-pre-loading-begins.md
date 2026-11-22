@@ -2,6 +2,9 @@
 title = "Half-Life 2 Pre-Loading Begins"
 date = 2004-08-27T17:34:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 **Cliffe writes:**  

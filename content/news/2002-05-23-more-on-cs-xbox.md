@@ -2,6 +2,9 @@
 title = "More on CS Xbox"
 date = 2002-05-23T16:20:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-05"]
 +++
 
 [HomeLAN](http://www.homelanfed.com/) have a short-ish interview with Valve's Gabe Newell about the recently announced port of Counter-Strike to the Xbox platform.  

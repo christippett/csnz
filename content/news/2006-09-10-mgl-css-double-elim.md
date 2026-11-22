@@ -2,6 +2,9 @@
 title = "MGL CSS DOUBLE ELIM"
 date = 2006-09-10T11:40:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-09"]
 +++
 
 MGL CSS double elim starts on monday the 11th of sept

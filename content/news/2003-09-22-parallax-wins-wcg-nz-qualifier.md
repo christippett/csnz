@@ -2,6 +2,9 @@
 title = "Parallax Wins WCG NZ Qualifier"
 date = 2003-09-22T01:05:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 Parallax have won the World Cyber Games 2003 New Zealand Qualifier held this weekend. The team have won a trip to Korea to represent New Zealand at the WCG 2003 Grand Final in Seoul in October.  

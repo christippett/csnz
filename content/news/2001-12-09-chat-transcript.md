@@ -2,6 +2,9 @@
 title = "Chat Transcript"
 date = 2001-12-09T23:58:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-12"]
 +++
 
 Here is a [transcript](http://www.gameplanet.co.nz/mag.dyn/Features/CSCZChat/) of the CSNZ Valve/Gearbox chat on Saturday.

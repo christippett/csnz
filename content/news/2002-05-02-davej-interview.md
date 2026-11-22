@@ -2,6 +2,9 @@
 title = "DaveJ Interview"
 date = 2002-05-02T13:19:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-05"]
 +++
 
 CS Nation have an [interview](http://csnation.counter-strike.net/articles.php/41/) with DaveJ, creator of de_dust, de_dust2, de_aztec, de_cbble and several other popular CS maps.  

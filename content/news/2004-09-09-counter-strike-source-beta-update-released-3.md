@@ -2,6 +2,9 @@
 title = "Counter-Strike Source Beta Update Released"
 date = 2004-09-09T15:02:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 **Valve writes:**  

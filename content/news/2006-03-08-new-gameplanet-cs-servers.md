@@ -2,6 +2,9 @@
 title = "New Gameplanet CS servers"
 date = 2006-03-08T22:01:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2006-03"]
 +++
 
 Gameplanet has launched a range of new Counter-Strike Source and CS 1.6 servers today.

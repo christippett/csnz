@@ -2,6 +2,9 @@
 title = "MGL Premier League"
 date = 2006-02-27T18:33:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-02"]
 +++
 
 ![](/images/news/a25ea738da2c.png)  

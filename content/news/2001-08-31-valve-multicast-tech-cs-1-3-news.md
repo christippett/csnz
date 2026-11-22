@@ -2,6 +2,9 @@
 title = "Valve Multicast tech/CS 1.3 news"
 date = 2001-08-31T13:21:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-08"]
 +++
 
 Some news and screenshots of what will be new in CS 1.3 has been posted at [VoodooExtreme](http://www.voodooextreme.com/) .

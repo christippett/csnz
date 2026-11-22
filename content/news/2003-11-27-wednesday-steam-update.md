@@ -2,6 +2,9 @@
 title = "Wednesday Steam Update"
 date = 2003-11-27T16:10:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-11"]
 +++
 
 Valve have pushed out the latest weekly Steam update. Steam is updated every Wednesday at 7pm PST (that's about 4pm every Thursday in NZ).

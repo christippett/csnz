@@ -2,6 +2,9 @@
 title = "ABC News CS Special"
 date = 2003-10-31T21:07:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 The US's [ABC NEWS](http://abcnews.go.com/) is featuring a [special](http://abcnews.go.com/sections/Business/SiliconInsider/SiliconInsider-1.html) entitled **(En)Counter Strike: Why Those Young Men Arent Watching TV Anymore** :

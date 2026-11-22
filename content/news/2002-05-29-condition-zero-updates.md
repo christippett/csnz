@@ -2,6 +2,9 @@
 title = "Condition Zero updates"
 date = 2002-05-29T20:24:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-05"]
 +++
 
 Here's a bunch of new CSCZ infos from around the web:  

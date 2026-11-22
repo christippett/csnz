@@ -2,6 +2,9 @@
 title = "[MGL] Summer Season 2003: Thurday 6th November"
 date = 2003-11-06T03:25:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-11"]
 +++
 
 Tonight's [MGL](http://www.mgleague.co.nz/) CS games are as follows:

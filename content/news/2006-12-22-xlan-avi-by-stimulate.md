@@ -2,6 +2,9 @@
 title = "XLAN AVI by Stimulate"
 date = 2006-12-22T22:44:00+13:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-12"]
 +++
 
 > **Quote**

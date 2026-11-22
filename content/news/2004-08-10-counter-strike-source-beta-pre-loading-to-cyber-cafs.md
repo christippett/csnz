@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source Beta Pre-Loading to Cyber Cafs"
 date = 2004-08-10T17:56:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 **Cliffe writes:**  

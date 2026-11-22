@@ -2,6 +2,9 @@
 title = "Interviews: trickery, ShaGuar, brunk, Xenon, kwak & akuji"
 date = 2003-09-08T00:30:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 - [trickery](http://schroet.com/scenenews.php?id=1812) (now TSG manager)  

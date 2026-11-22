@@ -2,6 +2,9 @@
 title = "Half-Life 2 CTF server"
 date = 2005-02-16T19:52:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-02"]
 +++
 
 Gameplanet has put up a server for the recently released [HL2CTF](http://www.hl2ctf.com/) Capture The Flag modification for Half-Life 2.

@@ -2,6 +2,9 @@
 title = "CPL World Tour Announcements"
 date = 2004-08-05T21:32:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 The CPL announced at the end of the CPL Summer Competition more details of the woulrd tour. For some reason, i see Counter-Strike in the summary over at gotfrag, and it looks like a multi game competition, instead of just a single game. So previous news my of been misleading to me. But here are more details.  

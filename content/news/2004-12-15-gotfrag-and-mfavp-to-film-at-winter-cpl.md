@@ -2,6 +2,9 @@
 title = "Gotfrag and MFAVP to film at Winter CPL"
 date = 2004-12-15T09:20:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-12"]
 +++
 
 **Mark Huebbe writes:**  

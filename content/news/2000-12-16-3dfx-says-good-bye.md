@@ -2,6 +2,9 @@
 title = "3dfx says good-bye"
 date = 2000-12-16T14:19:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-12"]
 +++
 
 Not directly related to Counter-Strike but most of 3dfx (maker of Voodoo graphics cards if you didn't know) has been sold to nVidia due to its rather bleak finacial situation.  

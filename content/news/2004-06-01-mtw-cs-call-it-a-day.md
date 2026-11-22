@@ -2,6 +2,9 @@
 title = "mTw.cs Call it a Day"
 date = 2004-06-01T17:26:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

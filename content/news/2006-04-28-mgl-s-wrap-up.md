@@ -2,6 +2,9 @@
 title = "MGL:S Wrap up"
 date = 2006-04-28T09:42:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-04"]
 +++
 
 Well done to all the teams who took part in this seasons MGL Source leauge

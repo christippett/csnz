@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source, Source Engine, and Source SDK Updates Available"
 date = 2005-03-10T14:45:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-03"]
 +++
 
 An update is available for Counter-Strike: Source, the Source Engine, and the Source SDK. The update will be applied automatically when your Steam client is restarted. The specific changes include:

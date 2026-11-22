@@ -2,6 +2,9 @@
 title = "Razer now 'best value' peripherals"
 date = 2006-12-12T13:50:00+13:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2006-12"]
 +++
 
 Top-end gaming peripheral brand Razer is now the best value for money brand in New Zealand, according to local distributor Gamewizz Digital which has announced a new pricing structure.

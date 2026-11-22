@@ -2,6 +2,9 @@
 title = "WEG Masters Schedule"
 date = 2006-03-30T19:29:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-03"]
 +++
 
 **Schedule**  

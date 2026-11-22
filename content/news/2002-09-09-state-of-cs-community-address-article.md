@@ -2,6 +2,9 @@
 title = "'State of CS Community Address' Article"
 date = 2002-09-09T12:42:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-09"]
 +++
 
 Jeffernaut, over at the [Got Lag? Gaming Network](http://www.gotlag.com/) has posted the first article in the websites history, ["State of CS Community Address."](http://www.gotlag.com/content/001.php) Just like the title says, its about the current state of the CS community and online gaming in general. Here's an excerpt:  

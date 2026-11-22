@@ -2,6 +2,9 @@
 title = "Clan page updated"
 date = 2001-01-26T19:37:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-01"]
 +++
 
 I've gone through all my emails and added all the clan pages people have sent me. If your page hasn't been added you obviously haven't given me **ALL** of the following details:

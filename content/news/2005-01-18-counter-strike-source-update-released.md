@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source Update Released"
 date = 2005-01-18T16:28:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-01"]
 +++
 
 **Alfred writes:**  

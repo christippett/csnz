@@ -2,6 +2,9 @@
 title = "WCG Seattle"
 date = 2006-03-02T19:11:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-03"]
 +++
 
 A WCG official press release has announced that the 2007 venue for WCG will be Seattle, USA. "Hosting the World Cyber Games in Seattle is a fitting tribute to our thriving video game industry, which has over fifty game development companies in the Puget Sound area," said Seattle Mayor Greg Nickels. "We welcome the opportunity to host participants from around the world and show them our Seattle hospitality."

@@ -2,6 +2,9 @@
 title = "eSports Spotlight: Four-Kings"
 date = 2004-06-21T21:22:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 Alex "Antmoo" Riley recently published an article that goes pretty indepth about one of UK's best multi-gaming clans, Four-Kings.  

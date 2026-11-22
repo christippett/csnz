@@ -2,6 +2,9 @@
 title = "Electronic Sports World Cup 2005 ASEAN to be hosted in Malaysia"
 date = 2005-04-19T23:03:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-04"]
 +++
 
 **syafiq writes:**  

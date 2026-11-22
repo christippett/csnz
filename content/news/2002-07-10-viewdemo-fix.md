@@ -2,6 +2,9 @@
 title = "viewdemo fix"
 date = 2002-07-10T09:25:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 Martin, the creator of the hltv/viewdemo has updated the viewdemo function (bug fixes):  

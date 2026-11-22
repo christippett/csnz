@@ -2,6 +2,9 @@
 title = "midway & Angel Munoz Inteviews"
 date = 2003-07-24T01:15:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-07"]
 +++
 
 **midway** (GotFrag)

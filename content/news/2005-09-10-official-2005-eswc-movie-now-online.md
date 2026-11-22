@@ -2,6 +2,9 @@
 title = "Official 2005 ESWC movie now online"
 date = 2005-09-10T13:05:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-09"]
 +++
 
 ![Official 2005 ESWC movie now online](/images/news/3ae76c6dbdef.jpg)

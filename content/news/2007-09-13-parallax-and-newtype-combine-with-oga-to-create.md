@@ -2,6 +2,9 @@
 title = "Parallax and Newtype Combine with OGA to Create..."
 date = 2007-09-13T16:06:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-09"]
 +++
 
 Team Sidewinder [TSW] was formed in September 2007 and is the result of combing 3 of New Zealand's top competitive gaming teams being:  

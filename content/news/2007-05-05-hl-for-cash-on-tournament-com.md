@@ -2,6 +2,9 @@
 title = "HL for cash on Tournament.com"
 date = 2007-05-05T10:24:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2007-05"]
 +++
 
 Upcoming website Tournament.com has made an agreement making the site the only officially licensed arena to host Half-Life 2: Deathmatch and Counter-Strike: Source game matches with cash prizes. Users will be able to compete against each other online and place small-scale stakes on their skills.

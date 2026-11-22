@@ -2,6 +2,9 @@
 title = "MGL CSS Ladder"
 date = 2007-07-24T17:59:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-07"]
 +++
 
 The MGL Team have reopened the MGL LADDER for Counter Strike Source teams..

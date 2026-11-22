@@ -2,6 +2,9 @@
 title = "Team astralis wins Finnish WCG Qualifier"
 date = 2004-06-19T17:18:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 The Finnish WCG Qualifier has recently finished. Team astralis beat DSky 16-10 in the final match .  

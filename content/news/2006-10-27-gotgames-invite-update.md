@@ -2,6 +2,9 @@
 title = "Gotgames Invite UPDATE"
 date = 2006-10-27T13:05:00+13:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-10"]
 +++
 
 **[Update #1](http://www.gotgames.com.au/)**  

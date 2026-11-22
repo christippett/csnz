@@ -2,6 +2,9 @@
 title = "Reality in Korea"
 date = 2002-10-26T22:37:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 NZ's own Team Reality flew out to Korea to compete at the [World Cyber Games 2002](http://www.worldcybergames.com/) on Friday. Team leader Charismo has posted his first update from Korea on the [Team Reality site](http://reality.cstrike.co.nz/news.php) with details of how they're getting on. Here's a snip:  

@@ -2,6 +2,9 @@
 title = "zEx|shaGuar Movie"
 date = 2003-03-30T21:52:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 **The Good News** : seb^vrstl has just created a movie focusing on ShaGuar from zEx.  

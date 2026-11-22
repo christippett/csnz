@@ -2,9 +2,9 @@
   <section>
     <h1>CSNZ</h1>
     <ul>
-      {% for link in [1,2,3,] %}
-      <li><a href="#{{ link }}">{{ loop.index}}. {{ link }}</a></li>
-      {% endfor %}
+      <li><a href="{{ get_url(path='/archive/') }}">News Archive</a></li>
+      <li><a href="#2">2. 2</a></li>
+      <li><a href="#3">3. 3</a></li>
     </ul>
   </section>
   <section>

@@ -2,6 +2,9 @@
 title = "Forsakens' Unite!"
 date = 2004-06-07T21:42:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

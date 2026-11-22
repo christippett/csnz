@@ -2,6 +2,9 @@
 title = "Parallax head off to World Cyber Games Grand Finals"
 date = 2003-10-09T00:26:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 ![WCGsymbol](/images/news/33bc540f44f8.gif) The 3rd [World Cyber Games](http://www.worldcybergames.com/) **Grand Final** will hold an opening ceremony on Oct. 12 at the Olympic Park in Seoul. Games will run through to Oct. 18, and will include competition between top gamers from around the world playing Age of Mythology, FIFA Soccer 2003, Halo, Half-Life: Counter-Strike, StarCraft: Brood War, Unreal Tournament 2003, and WarCraft III.

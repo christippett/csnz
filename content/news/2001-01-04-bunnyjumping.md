@@ -2,6 +2,9 @@
 title = "Bunnyjumping"
 date = 2001-01-04T16:30:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-01"]
 +++
 
 Some people were asking about bunnyjumping in the forums like what it is and how it is done. An article @ XGamers I noticed gives some pretty good info about it.

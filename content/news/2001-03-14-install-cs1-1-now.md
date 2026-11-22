@@ -2,6 +2,9 @@
 title = "Install CS1.1 Now"
 date = 2001-03-14T18:32:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-03"]
 +++
 
 Well it turns out that the HL x106 Server files are backward compatible with HL 1104 clients, so now that the server files are out, CS1.1 is totally playable.

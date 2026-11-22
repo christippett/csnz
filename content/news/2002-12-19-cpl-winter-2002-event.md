@@ -2,6 +2,9 @@
 title = "CPL Winter 2002 Event"
 date = 2002-12-19T00:04:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-12"]
 +++
 
 Over 50 clans will be fighting for the 1st prize of US$30,000 and the status of World Champions at the [CPL Winter Event 2002](http://www.thecpl.com/index.html?p=we2002) located in Dallas/Texas.

@@ -2,6 +2,9 @@
 title = "GoL Movie (and another kinda wacky one)"
 date = 2002-08-09T09:45:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-08"]
 +++
 
 Here's a movie of the best scenes that GameOnline and especially mTw.GoL|Element played at LAN Arena 7 and CPL Dallas, by MegaTefyt. Apparently the video is a kind of tribute to EleMenT, so the intro is a little bit long.  

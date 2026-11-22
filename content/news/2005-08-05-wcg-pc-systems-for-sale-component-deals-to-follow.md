@@ -2,6 +2,9 @@
 title = "WCG PC systems for sale, component deals to follow"
 date = 2005-08-05T14:44:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-08"]
 +++
 
 New Zealand WCG sponsor Playtech has confirmed specs for the PCs to be used at the national preliminary final on 1-2 October.  

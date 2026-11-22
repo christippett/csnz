@@ -2,6 +2,9 @@
 title = "dkt2 - destrukt's 2nd movie"
 date = 2003-06-05T00:10:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-06"]
 +++
 
 Brian "destrukt" Flander has just released his much anticipated 2nd CS movie.  

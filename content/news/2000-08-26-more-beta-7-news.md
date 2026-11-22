@@ -2,6 +2,9 @@
 title = "More Beta 7 news..."
 date = 2000-08-26T19:04:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-08"]
 +++
 
 Taken from [Mapcore](http://www.mapcore.com/) :

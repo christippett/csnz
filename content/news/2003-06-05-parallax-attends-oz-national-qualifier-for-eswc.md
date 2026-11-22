@@ -2,6 +2,9 @@
 title = "Parallax attends Oz National Qualifier for ESWC"
 date = 2003-06-05T03:57:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-06"]
 +++
 
 Top NZ clan [parallax](http://parallax.null.co.nz/) have been invited to attend the [Australian ESWC Qualifier National Finals](http://www.esworldcup.com/main.php?act=preliminaries&country=AU) on **this weekend** . The winning team will gain entry (and the financial support!) to the [Electronic Sports World Cup 2003 Grand Final](http://www.esworldcup.com/main.php) , taking place July 8-13th, in the Futuroscope, Poitiers, France.

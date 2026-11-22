@@ -2,6 +2,9 @@
 title = "CS 1.6 Net Code Explained by bds"
 date = 2003-09-11T17:05:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 bds from SK writes:

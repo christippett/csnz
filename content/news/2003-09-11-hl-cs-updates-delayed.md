@@ -2,6 +2,9 @@
 title = "HL/CS updates delayed"
 date = 2003-09-11T07:50:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 Steam and the HL/CS updates due for release this morning have been delayed. The updates should now be released tomorrow. No time has been given yet.  

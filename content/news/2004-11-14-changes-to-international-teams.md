@@ -2,6 +2,9 @@
 title = "Changes to international teams"
 date = 2004-11-14T21:17:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-11"]
 +++
 
 Haven't posted news for quite some time so here are a few snippets to tide you over.  

@@ -2,6 +2,9 @@
 title = "Just added the map cs_arctic (3.51 MB) to the main GiG server"
 date = 2000-02-17T12:00:00+13:00
 authors = ["SpankMe"]
+
+[taxonomies]
+archive = ["2000-02"]
 +++
 
 Just added the map [cs_arctic](http://www.planetquake.com/pandemonium/temp/cs_arctic.zip) (3.51 MB) to the main GiG server. It's a large map so downloading the zip file will be quicker than getting it from the server.

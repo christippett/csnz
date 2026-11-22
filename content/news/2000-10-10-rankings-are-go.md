@@ -2,6 +2,9 @@
 title = "Rankings Are Go!"
 date = 2000-10-10T23:36:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 The Gameplanet [Real-Time Player Rankings and Statistics](http://rankings.gameplanet.co.nz/) are back and better than ever!

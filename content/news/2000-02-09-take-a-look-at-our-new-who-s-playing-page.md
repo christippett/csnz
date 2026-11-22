@@ -1,6 +1,9 @@
 +++
 title = "Take a look at our new Who's Playing page"
 date = 2000-02-09T12:00:00+13:00
+
+[taxonomies]
+archive = ["2000-02"]
 +++
 
 Take a look at our new [Who's Playing](http://cstrike.co.nz/cgi-bin/hlmon.cgi) page. You can see what players are on all the NZ Counter-Strike server's and what map it's running.

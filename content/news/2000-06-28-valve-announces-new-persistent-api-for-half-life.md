@@ -2,6 +2,9 @@
 title = "Valve Announces New Persistent API for Half-Life"
 date = 2000-06-28T17:04:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-06"]
 +++
 
 Ripped striaght from cnet.com

@@ -2,6 +2,9 @@
 title = "WCG Christchurch qualifier to be held at Easter"
 date = 2005-01-15T13:35:00+13:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-01"]
 +++
 
 The South Island Gaming and Multiplayer Association (SIGMA) will be running a World Cyber Games qualifying tournament in Christchurch from March 25-27.

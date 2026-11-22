@@ -2,6 +2,9 @@
 title = "Steam Problems"
 date = 2004-07-27T07:57:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 As many of you know, steam has been going on and off regularly yesterday, Vavle have posted on their forums that they are doing everything they can, to fix the outside problem.  

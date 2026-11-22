@@ -2,6 +2,9 @@
 title = "Reality on HLTV Tonight"
 date = 2002-10-30T18:01:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 It looks now like all three of Team Reality's matches at WCG tonight will be available for spectating on HLTV, not just the match versus Poland as previously posted.

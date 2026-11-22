@@ -2,6 +2,9 @@
 title = "Converting Demo files to Avi"
 date = 2001-08-22T20:16:00+12:00
 authors = ["Smokly"]
+
+[taxonomies]
+archive = ["2001-08"]
 +++
 
 Heres a tutorial that allows you to convert AVI movies from DEM, or Half-Life demos. This means that you can record the movie while playing with no slow downs. Here's a tidbit:

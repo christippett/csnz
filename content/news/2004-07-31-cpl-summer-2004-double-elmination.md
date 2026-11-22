@@ -2,6 +2,9 @@
 title = "CPL Summer 2004 Double Elmination"
 date = 2004-07-31T10:00:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 After the first round of double elmination, the losers bracket has been formed.  

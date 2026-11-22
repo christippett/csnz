@@ -2,6 +2,9 @@
 title = "de_downtown_b2"
 date = 2000-10-31T18:36:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 [ToiletDuck](mailto:toiletduck@cstrike.co.nz) 's **de_downtown** Beta 2 is now running on [Gameplanet CS (C)](http://cstrike.co.nz/servers.html?cstrike2.gameplanet.co.nz:27016) .

@@ -2,6 +2,9 @@
 title = "CS beta 7 is out!! :D"
 date = 2000-08-27T05:00:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-08"]
 +++
 
 Here's a couple of mirrors to get started with.  

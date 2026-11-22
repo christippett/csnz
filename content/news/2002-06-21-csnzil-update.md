@@ -2,6 +2,9 @@
 title = "CSNZIL Update"
 date = 2002-06-21T15:15:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-06"]
 +++
 
 Ryder sends word that the CSNZ Invitational League tournament is due to start soon, once a few outstanding issues are sorted.  

@@ -2,6 +2,9 @@
 title = "Vilden pickd up by NiP!"
 date = 2005-02-28T11:15:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2005-02"]
 +++
 
 **uNda* writes:**  

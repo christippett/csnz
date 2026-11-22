@@ -2,6 +2,9 @@
 title = "Legacy Week In Review"
 date = 2001-08-13T17:17:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-08"]
 +++
 
 Opium has sent through another [Legacy](http://legacy.gamer.net.nz/) week in review:

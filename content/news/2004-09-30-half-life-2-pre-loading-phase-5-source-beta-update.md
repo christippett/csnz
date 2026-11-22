@@ -2,6 +2,9 @@
 title = "Half-Life 2 Pre-Loading Phase 5; Source Beta Update"
 date = 2004-09-30T13:47:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 **Valve writes:**  

@@ -2,6 +2,9 @@
 title = "WCG grand final group draw tomorrow"
 date = 2006-09-19T23:42:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2006-09"]
 +++
 
 The countdown to the WCG 2006 Grand Final in Monza, Italy, will begin with the group draw to be held tomorrow. Over 1.25 million competitors from 70 participating countries are shaping down to an elite 700.

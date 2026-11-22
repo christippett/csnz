@@ -2,6 +2,9 @@
 title = "Updating and stuff"
 date = 2000-07-16T20:41:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-07"]
 +++
 
 I'm back so the clan and screenshot pages will be updated soonish.

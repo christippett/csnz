@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source beta pre-loading phase 2"
 date = 2004-08-17T11:55:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

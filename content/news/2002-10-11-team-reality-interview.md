@@ -2,6 +2,9 @@
 title = "Team Reality Interview"
 date = 2002-10-11T21:20:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 NZ Counter-Strike clan [Team Reality](http://reality.cstrike.co.nz/) are set to compete at the [World Cyber Games](http://www.worldcybergames.com/) 2002 event in Korea this year, a high profile international professional gaming event.

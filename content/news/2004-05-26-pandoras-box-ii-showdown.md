@@ -2,6 +2,9 @@
 title = "Pandoras Box II: Showdown"
 date = 2004-05-26T13:15:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **Lemming writes:**  

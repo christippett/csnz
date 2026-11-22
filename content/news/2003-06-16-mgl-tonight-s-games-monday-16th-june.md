@@ -2,6 +2,9 @@
 title = "[MGL] Tonight's Games, Monday 16th June"
 date = 2003-06-16T20:47:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-06"]
 +++
 
 Tonight's [Gameplanet MGL](http://www.mgl.net.nz/) CS tournament games are as follows:

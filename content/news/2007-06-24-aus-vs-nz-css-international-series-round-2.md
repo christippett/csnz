@@ -2,6 +2,9 @@
 title = "AUS vs NZ CSS International Series Round 2"
 date = 2007-06-24T12:44:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-06"]
 +++
 
 Round 2 of the Australia vs New Zealand CS Source International Series commences on Sunday 24th June 2007 (TONIGHT) at 9:00PM NZST (7:00PM AUST). After a being defeated by a massive 16 - 4 blow, the New Zealand'ers will need to pick up their game to win back to equal the score on de_inferno. Both Australia and New Zealand all-star teams remain unchanged and a more balanced game is expected as rumors of both teams practicing have been heard.

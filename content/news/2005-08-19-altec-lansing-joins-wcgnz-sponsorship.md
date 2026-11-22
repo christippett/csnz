@@ -2,6 +2,9 @@
 title = "Altec Lansing joins WCGNZ sponsorship"
 date = 2005-08-19T21:25:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-08"]
 +++
 
 Altec Lansing has become a sponsor of the World Cyber Games national preliminary final in Auckland from 30 September - 2 October, providing sound systems for Half Life TV and prizes for top-placing competitors in all games.

@@ -2,6 +2,9 @@
 title = "America's Army: Recon Demo (CS-like game)"
 date = 2002-07-04T18:25:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 The America's Army: Recon Demo has been released. You can [download](http://www.nvidia.com/view.asp?IO=army_download) it from Nvida. Multiplayer is activated at 2AM CDT.

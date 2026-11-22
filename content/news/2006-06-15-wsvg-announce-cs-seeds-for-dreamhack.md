@@ -2,6 +2,9 @@
 title = "WSVG announce CS seeds for DreamHack"
 date = 2006-06-15T13:20:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-06"]
 +++
 
 The **World Series of Video Games** ( **WSVG** ) and their year-long gaming circuit will be beginning in a couple of days time at both the **LanWar** and **DreamHack** events. The WSVG will be touring the world with qualifying tournaments all throughout this year, giving individuals and teams a chance to qualify for the **WSVG Grand Finals** in several months time. Each event will include tournaments in a number of various games, with cash and other prizes for the winners.

@@ -2,6 +2,9 @@
 title = "CPL Winter 2002 CS Championship"
 date = 2002-09-06T14:15:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-09"]
 +++
 
 The CPL announced that the online registration for the $100,000 CS Championship, to take place at the CPL Pentium 4 Processor Winter 2002 Event, will open Tuesday, Sept 10, 2002. Total cash prizes for this tournament are $100,000 and the winning team will receive $30,000. Only 64 teams can register for this tournament. All teams must register online and complete their registration by October 1, 2002.  

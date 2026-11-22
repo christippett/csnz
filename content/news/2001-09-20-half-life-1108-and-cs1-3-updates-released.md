@@ -2,6 +2,9 @@
 title = "Half-Life 1108 and CS1.3 updates released"
 date = 2001-09-20T13:48:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-09"]
 +++
 
 ![CS1.3](/images/news/c05e7fee86d4.gif) ![HL1108](/images/news/26fad3d2fbee.gif) Valve have released the eagerly anticipated Half-Life v1.1.0.8 and Counter-Strike v1.3 updates. GP has the files mirrored locally, as follows:

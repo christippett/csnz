@@ -2,6 +2,9 @@
 title = "WCG BYOC LAN Numbers Requested"
 date = 2004-09-14T12:43:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 The organisers of the [World Cyber Games 2004 NZ Preliminary](http://www.worldcybergames.co.nz/) are requesting all registered teams to contact them with details of how many players will be bringing PCs to the BYOC LAN at the event starting this Friday.

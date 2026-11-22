@@ -2,6 +2,9 @@
 title = "Guide To FPS Etiquette"
 date = 2001-10-01T10:50:00+12:00
 authors = ["RzA"]
+
+[taxonomies]
+archive = ["2001-10"]
 +++
 
 [3dActionPlanet](http://www.3dactionplanet.com/) and its collective voice have come up with a [Rulebook](http://www.3dactionplanet.com/features/editorials/fpsetiquette1/) for the untrained in the fine art of playing fair.  

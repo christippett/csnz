@@ -2,6 +2,9 @@
 title = "America's Army: Operations info"
 date = 2002-07-05T13:23:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 While waiting for your [200 meg download from GamePlanet](http://downloads.gameplanet.co.nz/dl.dyn/Files/3086.html) to finish, check out this [interview](http://www.homelanfed.com/index.php?id=7557)

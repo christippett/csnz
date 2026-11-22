@@ -2,6 +2,9 @@
 title = "WCG Announces Rule Changes"
 date = 2005-04-20T18:17:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2005-04"]
 +++
 
 The governing body of the World Cyber Games (WCG), ICM, has released the updated rules for this years WCG. This year is the 5th annual WCG tournament and the first time in which organisers have consulted professional players concerning the format of WCG game play.

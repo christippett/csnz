@@ -2,6 +2,9 @@
 title = "UK CPL Qualifier"
 date = 2004-12-03T22:21:00+13:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-12"]
 +++
 
 This week the best teams in the UK fight it out at the UK CPL Qualifier, hosted by GameFrontier. Big names such as 4Kings, LANimals, Landed and 2s2p have been confirmed. Here are the groups.

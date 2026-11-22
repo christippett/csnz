@@ -2,6 +2,9 @@
 title = "It's 4x4 Time Again!"
 date = 2001-03-19T15:49:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-03"]
 +++
 
 HO-Nemises writes:

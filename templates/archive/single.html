@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+{% set first_page = term.pages | first %}
+<section class="post">
+  <div class="post-date-bar">
+    <a href="{{ get_url(path='/archive/') }}">News Archive</a> :
+    <strong>{{ first_page.date | date(format="%B %Y", timezone="Pacific/Auckland") }}</strong>
+  </div>
+</section>
+{% set pages = term.pages %}
+{% include "partials/post-list.html" %}
+{% endblock content %}
+{% block rightbar %}
+{% set archive_ym = term.name %}
+{% include "soapbox-sidebar.html" %}
+{% endblock rightbar %}

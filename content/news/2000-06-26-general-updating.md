@@ -2,6 +2,9 @@
 title = "General updating"
 date = 2000-06-26T20:54:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-06"]
 +++
 
 As always after a new beta version there is little news to post.

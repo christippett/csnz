@@ -2,6 +2,9 @@
 title = "Next version info"
 date = 2000-10-22T14:13:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 CSNation has updated with all the information so far on V1.0 of Counter-Strike.

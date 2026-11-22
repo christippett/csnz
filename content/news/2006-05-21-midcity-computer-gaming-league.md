@@ -2,6 +2,9 @@
 title = "Midcity Computer Gaming League"
 date = 2006-05-21T10:24:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2006-05"]
 +++
 
 The Midcity Computer Gaming League kicks off today with first round matches starting at 10:00AM. Todays draw consists of:  

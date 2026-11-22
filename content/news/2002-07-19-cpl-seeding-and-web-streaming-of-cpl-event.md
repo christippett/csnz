@@ -2,6 +2,9 @@
 title = "CPL Seeding and Web Streaming of CPL Event"
 date = 2002-07-19T13:07:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 **CPL Seeding**  

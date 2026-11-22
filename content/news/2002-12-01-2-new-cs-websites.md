@@ -2,6 +2,9 @@
 title = "2 new CS websites"
 date = 2002-12-01T18:26:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-12"]
 +++
 
 Here's a few new sites for you to check out:

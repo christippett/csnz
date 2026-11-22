@@ -2,6 +2,9 @@
 title = "The Colosseum results so far..."
 date = 2000-07-02T14:47:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-07"]
 +++
 
 Quoted straight from Zedefiler:  

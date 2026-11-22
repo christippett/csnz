@@ -2,6 +2,9 @@
 title = "CS:CZ deja vu..."
 date = 2002-08-01T09:21:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-08"]
 +++
 
 Not another delay? Yup, [Gameplay's Release Radar](http://shop.gameplay.co.uk/webstore/release_radar.asp) has informed its suscribers today via their newsletter that Counter-Strike: Condition Zero has been delayed until March 2003.

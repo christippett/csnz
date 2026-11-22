@@ -2,6 +2,9 @@
 title = "akimbot for CS1.6, mIRC Power Pack and HLSW v1.0.0.11 BETA"
 date = 2003-10-12T21:14:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 **akimbot for CS1.6**  

@@ -1,6 +1,9 @@
 +++
 title = "Have heard rumors of at least two more NZ Counter-Strike servers..."
 date = 2000-01-12T12:00:00+13:00
+
+[taxonomies]
+archive = ["2000-01"]
 +++
 
 Have heard rumors of at least two more NZ Counter-Strike servers on the way. Good to see this game really taking off. I certainly consider it the best realistic FPS available today. With 5.1c having decreased the LAG problems in Beta 5 and information on Beta 6 being posted on official sites, things are looking good for the future of this great game.

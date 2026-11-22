@@ -2,6 +2,9 @@
 title = "The return of eoL?"
 date = 2004-05-10T19:22:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 Cease writes:

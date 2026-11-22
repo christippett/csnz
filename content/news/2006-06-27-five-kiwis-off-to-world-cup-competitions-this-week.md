@@ -2,6 +2,9 @@
 title = "Five Kiwis off to world cup competitions this week"
 date = 2006-06-27T01:33:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2006-06"]
 +++
 
 This weekend will see the 2006 Electronic Sports World Cup take place from 30th June to 2nd July in Paris.

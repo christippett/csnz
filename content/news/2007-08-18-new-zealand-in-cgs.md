@@ -2,6 +2,9 @@
 title = "New Zealand in CGS"
 date = 2007-08-18T17:16:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-08"]
 +++
 
 Well the CGS draw has been announced for the region 6 qualifiers.

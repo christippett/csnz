@@ -2,6 +2,9 @@
 title = "Valve patch tomorrow"
 date = 2000-10-25T16:10:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-10"]
 +++
 
 From CSNation:

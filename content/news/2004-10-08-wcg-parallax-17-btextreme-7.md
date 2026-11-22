@@ -2,6 +2,9 @@
 title = "WCG: Parallax 17, bTeXtreme 7"
 date = 2004-10-08T12:18:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-10"]
 +++
 
 Parallax played their second and final match of WCG this morning, and fired up to score a victory over the team from Panama, bTexTreme.

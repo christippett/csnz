@@ -2,6 +2,9 @@
 title = "IMPORTANT ANNOUNCEMENT"
 date = 2000-09-13T22:37:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2000-09"]
 +++
 
 **The GameZone CS servers are now part of the Gameplanet Network** , which was launched earlier today. The servers have been renamed to Gameplanet CS (A), (B) and (C). The server addresses will remain the same at this time.

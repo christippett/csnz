@@ -2,6 +2,9 @@
 title = "Online Community Tracks Down Half-Life 2 Hackers"
 date = 2004-06-11T09:57:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 Arrests have been made in several countries related to the break-in to Valve's network, theft of the Half-Life 2 source code, and release of the source code on the Internet.

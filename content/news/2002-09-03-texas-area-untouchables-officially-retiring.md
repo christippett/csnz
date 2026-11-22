@@ -2,6 +2,9 @@
 title = "Texas Area Untouchables Officially Retiring"
 date = 2002-09-03T19:55:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-09"]
 +++
 
 beavis007 posted [on SoGamed forums](http://www.sogamed.com/community.php?id=3867&type=n) :  

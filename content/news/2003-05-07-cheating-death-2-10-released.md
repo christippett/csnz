@@ -2,6 +2,9 @@
 title = "Cheating Death 2.10 Released"
 date = 2003-05-07T15:19:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-05"]
 +++
 
 The new version of CD includes DoD support as well as several new detections. *Changelog* :  

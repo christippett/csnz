@@ -2,6 +2,9 @@
 title = "Dunedin WCG qualifier to be held over ANZAC weekend"
 date = 2005-02-01T23:57:00+13:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-02"]
 +++
 
 The [South Island Gaming and Multiplayer Association](http://www.sigma.net.nz/) will run a [World Cyber Games](http://www.worldcybergames.com/) Dunedin qualifying tournament at ANZAC weekend, 23-25 April.

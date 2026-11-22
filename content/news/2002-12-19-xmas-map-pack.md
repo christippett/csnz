@@ -2,6 +2,9 @@
 title = "Xmas Map-pack"
 date = 2002-12-19T02:08:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-12"]
 +++
 
 Gunslinger and [00]Hotman from [www.cstrike.de](http://www.cstrike.de/) have collected together a pack of maps with winter settings to help give CS that special Xmas flavour...

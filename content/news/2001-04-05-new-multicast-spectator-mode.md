@@ -2,6 +2,9 @@
 title = "New Multicast Spectator Mode"
 date = 2001-04-05T00:14:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-04"]
 +++
 
 Interesting stuff I just stole from a post by TD on NZF:

@@ -2,6 +2,9 @@
 title = "NoA purchase elemeNt"
 date = 2004-05-20T15:25:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **cease writes:**  

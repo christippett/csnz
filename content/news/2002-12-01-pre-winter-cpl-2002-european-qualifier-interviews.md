@@ -2,6 +2,9 @@
 title = "Pre- Winter CPL 2002 European qualifier interviews"
 date = 2002-12-01T18:31:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-12"]
 +++
 
 [Sogamed](http://www.cstrike.co.nz/site.dyn/News/Archives.200212/sogamed.com) has some [background info](http://www.sogamed.com/features.php?id=28) and 10 new interviews with: \<br-> ONE|BL  

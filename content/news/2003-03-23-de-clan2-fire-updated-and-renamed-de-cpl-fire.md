@@ -2,6 +2,9 @@
 title = "de_clan2_fire Updated and Renamed - de_cpl_fire"
 date = 2003-03-23T18:21:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 Barney (aka Narby, creator of de_aztec, de_inferno, de_airstrip etc) has reworked the CPL map de_clan2_fire, and renamed it de_cpl_fire.

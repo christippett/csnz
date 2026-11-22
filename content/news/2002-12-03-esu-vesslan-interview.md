@@ -2,6 +2,9 @@
 title = "esu|vesslan Interview"
 date = 2002-12-03T15:13:00+13:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-12"]
 +++
 
 Another goodie from [gotfrag.com](http://www.gotfrag.com/) - an [esu|vesslan Interview](http://www.gotfrag.com/?node=comnews&id=28&x=8B0BD19B)

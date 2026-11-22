@@ -2,6 +2,9 @@
 title = "Clan page update"
 date = 2000-12-07T13:20:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-12"]
 +++
 
 I've finally updated the clan list with everyone who emailed since I last updated them.

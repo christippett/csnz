@@ -2,6 +2,9 @@
 title = "Console Connector 1.5.2"
 date = 2002-09-06T14:16:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-09"]
 +++
 
 [Console Connector](http://hlcc.digitalrice.com/) has been updated to version 1.5.2.  

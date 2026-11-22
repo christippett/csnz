@@ -2,6 +2,9 @@
 title = "[R] Reality disqualified from World Cyber Games"
 date = 2001-11-10T18:36:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2001-11"]
 +++
 
 After some [earlier controversy](http://www.gameplanet.co.nz/mag.dyn/News/2655.html) , Reality have been disqualified from competing in Korea for the World Cyber Games.

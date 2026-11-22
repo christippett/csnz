@@ -2,6 +2,9 @@
 title = "New Half-Life and Counter-Strike patch coming soon"
 date = 2001-07-11T19:35:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-07"]
 +++
 
 Cut and pasted from from [Counter-Strike.net](http://www.counter-strike.net/) :

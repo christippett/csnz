@@ -2,6 +2,9 @@
 title = "BREAKING CSNZ NEWS"
 date = 2007-04-20T14:48:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-04"]
 +++
 
 --BREAKING NEWS--

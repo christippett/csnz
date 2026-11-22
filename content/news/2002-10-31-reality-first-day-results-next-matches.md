@@ -2,6 +2,9 @@
 title = "Reality First Day Results, Next Matches"
 date = 2002-10-31T15:09:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 In their first three matches at the WCG 2002 in Korea yesterday, Team Reality pleased fans by scoring convincing victories against both Mexico and Poland, followed by a very narrow loss to Belgium (who, strangely, only narrowly beat Mexico and Poland) later in the evening.  

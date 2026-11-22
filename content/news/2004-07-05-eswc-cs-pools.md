@@ -2,6 +2,9 @@
 title = "ESWC CS Pools"
 date = 2004-07-05T20:10:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 **ESWC CS Male Seedings**  

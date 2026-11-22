@@ -2,6 +2,9 @@
 title = "CPL Summer 2004 Coverage"
 date = 2004-07-30T07:58:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 Schroet Kommando have done some excellent work writing up mountain of information. Their coverage of the CPL Summer 2004 looks to be very good, check it all out [here](http://www.sk-gaming.com/features.php?id=249&insider=0) .  

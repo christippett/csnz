@@ -2,6 +2,9 @@
 title = "de_simpsons Review"
 date = 2002-09-09T12:45:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-09"]
 +++
 
 Garmer from [CS Extreme](http://www.cs-extreme.net/) has just emailed us to say that he's posted a review of Soup's long awaited - and just released - map, de_simpsons.

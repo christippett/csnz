@@ -2,6 +2,9 @@
 title = "[MGL] Tonight's Games, Tue 11 Mar"
 date = 2003-03-11T11:54:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 Tonight's [Gameplanet MGL](http://www.mgl.net.nz/) CS tournament games are as follows:

@@ -2,6 +2,9 @@
 title = "BSL interviewed"
 date = 2004-05-17T10:24:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-05"]
 +++
 
 **daemon.evo writes:**  

@@ -2,6 +2,9 @@
 title = "Realbot Beta 1 released"
 date = 2000-12-23T17:45:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-12"]
 +++
 
 Beta 1 of (in my opinion) the best bot for Counter-Strike has been released which you can download @ [http://www.home.zonnet.nl/counterbot/rb_beta1.zip](http://www.home.zonnet.nl/counterbot/rb_beta1.zip) . Lots of stuff added and fixed in this release:

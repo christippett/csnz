@@ -2,6 +2,9 @@
 title = "Condition Zero Out Now!!"
 date = 2004-03-25T14:29:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-03"]
 +++
 
 After uncountable delays, *Counter-Strike: Condition Zero* is finally here!  

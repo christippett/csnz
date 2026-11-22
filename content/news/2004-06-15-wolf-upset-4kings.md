@@ -2,6 +2,9 @@
 title = "=WOLF= upset 4Kings"
 date = 2004-06-15T14:22:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

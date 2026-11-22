@@ -2,6 +2,9 @@
 title = "Namco Named Valve's Official Cyber Cafe Reseller In Japan"
 date = 2004-08-10T17:54:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 Tokyo, Japan -- August 3, 2004 - Valve(tm) Corporation, one of the world's largest developers of online computer games, has selected Japan-based Namco, Ltd. as its representative to distribute its already famous games, including Half-Life(r), Counter-Strike(TM), and Day of Defeat(TM), to the cyber cafe community in Japan. Namco is currently the only authorized cyber cafe reseller in Japan for Valve games.

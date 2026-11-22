@@ -2,6 +2,9 @@
 title = "CS 1.4 anti-cheat details"
 date = 2002-04-24T14:41:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-04"]
 +++
 
 Erik Johnson from Valve posted the following information to the Half-Life server administrators' mailing list regarding the new anti-cheat technology in Half-Life v1.1.0.9, due for release tomorrow morning:  

@@ -2,6 +2,9 @@
 title = "SK Loses 3 Members"
 date = 2002-08-06T22:08:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-08"]
 +++
 
 dyN, Drako and X-eQutR left SK jesterday.  

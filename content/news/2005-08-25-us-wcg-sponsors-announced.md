@@ -2,6 +2,9 @@
 title = "US WCG sponsors announced"
 date = 2005-08-25T11:40:00+12:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2005-08"]
 +++
 
 The World Cyber Games today announced that Samsung Electronics, Intel, Razer and Shuttle will sponsor the World Cyber Games 2005 US National Final at New York's Hammerstein Ballroom from September 8-10, 2005.

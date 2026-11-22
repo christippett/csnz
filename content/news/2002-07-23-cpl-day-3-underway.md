@@ -2,6 +2,9 @@
 title = "CPL day 3 underway"
 date = 2002-07-23T09:26:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 Right now the HLTV is laggy and it's hard to get a spot on some servers.

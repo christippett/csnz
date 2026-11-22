@@ -2,6 +2,9 @@
 title = "Rival's Playbook"
 date = 2004-09-02T22:00:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 After finishing 3rd at the recent CPL Summer, Gotfrag have taken the time to publish a "playbook" going over some of Rival's strategies. Here's a quote from the playbook.  

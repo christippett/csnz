@@ -2,6 +2,9 @@
 title = "Latest GameSpy Arcade Installer has virus"
 date = 2002-06-28T10:09:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-06"]
 +++
 
 For everyone who downloaded **Gamespy Arcade** recently.  

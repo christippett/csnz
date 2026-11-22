@@ -2,6 +2,9 @@
 title = "Counter-Strike Source Beta Update Released"
 date = 2004-08-21T16:13:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

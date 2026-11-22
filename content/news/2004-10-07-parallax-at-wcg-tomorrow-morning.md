@@ -2,6 +2,9 @@
 title = "Parallax at WCG Tomorrow Morning"
 date = 2004-10-07T23:24:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-10"]
 +++
 
 Parallax will be playing their WCG matches tomorrow morning, starting with Finland (astralis) at **7:30am** NZ time and followed by Panama (bTeXtreme) at **11:00am** .

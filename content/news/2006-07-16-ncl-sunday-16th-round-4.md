@@ -2,6 +2,9 @@
 title = "NCL Sunday 16th Round 4"
 date = 2006-07-16T11:44:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-07"]
 +++
 
 ![](/images/news/a25ea738da2c.png)

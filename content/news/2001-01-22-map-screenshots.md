@@ -2,6 +2,9 @@
 title = "Map Screenshots"
 date = 2001-01-22T16:57:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-01"]
 +++
 
 The [Offical Counter-Strike Homepage](http://www.counter-strike.net/) has been updated with screenshots from de_inferno which may be included in V1.1.

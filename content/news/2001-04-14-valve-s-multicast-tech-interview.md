@@ -2,6 +2,9 @@
 title = "Valve's Multicast Tech Interview"
 date = 2001-04-14T14:48:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-04"]
 +++
 
 Noticed this interview on the new spectator mode to be released for Half-Life and its mods. Here is one of the many questions asked:

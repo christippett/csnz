@@ -2,6 +2,9 @@
 title = "Day of Defeat out soon!"
 date = 2001-01-09T15:35:00+13:00
 authors = ["Smokly"]
+
+[taxonomies]
+archive = ["2001-01"]
 +++
 
 I remember looking at this mod under a year ago, just waiting for it to be released, heres some news straight from there site:

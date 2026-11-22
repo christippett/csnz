@@ -2,6 +2,9 @@
 title = "More Details Released on the CPL World Tour"
 date = 2004-07-15T01:16:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 The CPL has just released more news about the CPL World Tour which isnt very promising for us CS players.  

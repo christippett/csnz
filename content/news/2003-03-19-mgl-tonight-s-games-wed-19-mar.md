@@ -2,6 +2,9 @@
 title = "[MGL] Tonight's Games, Wed 19 Mar"
 date = 2003-03-19T10:46:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-03"]
 +++
 
 **IMPORTANT:** You will need the **de_clan1_mill** map in order to spectate or play in these games. **[Download here.](http://www.mgl.net.nz/de_clan1_mill.zip)** (2.4 MB)

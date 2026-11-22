@@ -2,6 +2,9 @@
 title = "CS Movie Helper & NIPPER CS Map Pack"
 date = 2003-09-05T01:16:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 **CS Movie Helper**  

@@ -2,6 +2,9 @@
 title = "Simpsons Models"
 date = 2002-07-14T13:10:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2002-07"]
 +++
 
 [Small Sumo](http://members.iinet.net.au/~maple/sumo/) has made some [CS player models of Simpsons characters](http://members.iinet.net.au/~maple/sumo/models/models.htm) . These are sure to be fun when [de_simpsons](http://csnation.counter-strike.net/comments.php?id=4708) is released. Here's a little sample of what they look like:

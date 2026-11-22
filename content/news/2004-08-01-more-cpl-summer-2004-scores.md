@@ -2,6 +2,9 @@
 title = "More CPL Summer 2004 Scores"
 date = 2004-08-01T10:54:00+12:00
 authors = ["Lemming"]
+
+[taxonomies]
+archive = ["2004-08"]
 +++
 
 More games have been completed with a few big names such as 3D, DSkyline and 4Kings all forced out of the competition.  

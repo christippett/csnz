@@ -2,6 +2,9 @@
 title = "CZ, CS Update Released"
 date = 2004-07-02T17:13:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-07"]
 +++
 
 Couple of days late with this one but here it is anyway...

@@ -2,6 +2,9 @@
 title = "Loss to Germany"
 date = 2002-10-31T21:10:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-10"]
 +++
 
 Team Reality played Germany today at WCG2002 in the first round of the double-elimination tournament, after successfully qualifying in the full league last night.  

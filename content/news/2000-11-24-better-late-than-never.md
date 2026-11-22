@@ -2,6 +2,9 @@
 title = "Better late than never"
 date = 2000-11-24T22:04:00+13:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2000-11"]
 +++
 
 RealBot FTR 2.1 was released a few days ago that fixes an aiming bug.

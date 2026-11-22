@@ -2,6 +2,9 @@
 title = "Low 1.6 FPS Player/Weapon Models, Steam on LAN Info & CS Rambo Lesson Review"
 date = 2003-10-01T02:55:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-10"]
 +++
 
 **Low FPS Models**  

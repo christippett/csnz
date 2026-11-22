@@ -1,7 +1,7 @@
 # The URL the site will be built for
 base_url = "https://www.cstrike.co.nz"
 title = "Counter Strike NZ"
-taxonomies = [{name = "authors"}]
+taxonomies = [{name = "authors"}, {name = "archive"}]
 
 
 # Whether to automatically compile all Sass files in the sass directory

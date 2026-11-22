@@ -2,6 +2,9 @@
 title = "AUS vs NZ CS: Source International Series SourceTV"
 date = 2006-04-22T19:09:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-04"]
 +++
 
 Match #1 of the Australia versus New Zealand CS:Source series commences at 9pm NZST Sunday 23 <sup>rd</sup> April. SourceTV ip's have been announced for the upcoming matches.

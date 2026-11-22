@@ -2,6 +2,9 @@
 title = "Havana Easter Egg"
 date = 2002-05-15T14:19:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2002-05"]
 +++
 
 [CS-Nation](http://csnation.counter-strike.net/) have posted instructions for viewing an "easter egg" in the new **cs_havana** map. The secret room contains a model of a vintage truck and a map of cs_havana on the wall.  

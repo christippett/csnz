@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source Available Next Week"
 date = 2004-09-29T19:43:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-09"]
 +++
 
 Valve Software founder Gabe Newell has announced that *Counter-Strike: Source* , the updated version of *Counter-Strike* running on the *Half-Life 2* Source engine, will be available via the company's [Steam](http://www.steampowered.com/) distribution platform next week.

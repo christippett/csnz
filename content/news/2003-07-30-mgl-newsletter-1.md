@@ -2,6 +2,9 @@
 title = "[MGL] Newsletter #1"
 date = 2003-07-30T23:19:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-07"]
 +++
 
 ![MGLlogo.jpg](/images/news/54bcb8d210bc.jpg)

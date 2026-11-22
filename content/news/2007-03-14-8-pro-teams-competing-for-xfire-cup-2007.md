@@ -2,6 +2,9 @@
 title = "8 pro teams competing for Xfire Cup 2007"
 date = 2007-03-14T23:32:00+13:00
 authors = ["M"]
+
+[taxonomies]
+archive = ["2007-03"]
 +++
 
 MTV Networks' Xfire division has announced the 'Ridiculously Long Lasting Stride Xfire Cup 2007', an online Counter-Strike: Source invitational tournament bringing the best North American teams together to compete for US$24,000 in winnings. The first of its kind tournament is sponsored by Stride 'The Ridiculously Long Lasting Gum'.

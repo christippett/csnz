@@ -2,6 +2,9 @@
 title = "Counter-Strike: Source Releasing Tomorrow"
 date = 2004-10-07T11:48:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-10"]
 +++
 
 Valve Software announced today that the *Half-Life 2* offers available through its [Steam](http://www.steampowered.com/) distribution platform will be ready for purchase tomorrow from 7:00 am (NZ time), and *Counter-Strike: Source* will be released at the same time.  

@@ -2,6 +2,9 @@
 title = "MGL Clash of the Titans"
 date = 2007-08-11T17:32:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2007-08"]
 +++
 
 Tommorow night sees two of MGL's undefeated teams take eachother on in a CGS style battle to determine the better of the two teams.

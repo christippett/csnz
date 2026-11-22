@@ -2,6 +2,9 @@
 title = "SteelSeries creates world's first dedicated online security solutioned"
 date = 2006-06-01T12:06:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-06"]
 +++
 
 SteelSeries, a leading manufacturer of professional gaming gear, has announced a new partnership with BullGuard, specialists in user-friendly PC and mobile security solutions. The two brands, specialists in their respective areas of business, are together creating the world's first dedicated security solution for online gamers.

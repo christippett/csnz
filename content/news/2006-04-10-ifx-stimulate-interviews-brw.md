@@ -2,6 +2,9 @@
 title = "iFx|stimulate Interviews BRW"
 date = 2006-04-10T22:23:00+12:00
 authors = ["BRW"]
+
+[taxonomies]
+archive = ["2006-04"]
 +++
 
 [iFx|Stimulate]To start off, why dont you introduce yourself. A little about yourself, what your hobbies are, when you started playing CS, and what your favourite version is.

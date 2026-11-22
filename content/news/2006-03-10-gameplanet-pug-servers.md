@@ -2,6 +2,9 @@
 title = "Gameplanet PUG servers"
 date = 2006-03-10T21:23:00+13:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2006-03"]
 +++
 
 Thanks to Ard-Choille for hosting a bot, and well, me, for providing a server, CSNZ now has two pug channels, one 1.6 and one Source!

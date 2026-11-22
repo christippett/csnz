@@ -2,6 +2,9 @@
 title = "'mordi' now qualify for WCG.no"
 date = 2004-06-02T22:35:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2004-06"]
 +++
 
 **alu writes:**  

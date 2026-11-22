@@ -2,6 +2,9 @@
 title = "Planetarion round 4 signups open!!!"
 date = 2001-04-20T19:38:00+12:00
 authors = ["ToiletDuck"]
+
+[taxonomies]
+archive = ["2001-04"]
 +++
 
 Nothing to do with CS but since many people do play both games thought I might let everyone know you can now signup for the next round starting in a few days. If you have no f@#$king idea what Planterion is you can find out [here](http://www.planetarion.com/) .

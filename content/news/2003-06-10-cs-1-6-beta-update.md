@@ -2,6 +2,9 @@
 title = "CS 1.6 Beta update"
 date = 2003-06-10T16:13:00+12:00
 authors = ["Egor"]
+
+[taxonomies]
+archive = ["2003-06"]
 +++
 
 [CS Nation](http://csnation.counter-strike.net/) reports that a new version of the CS 1.6 BETA has been released, the major new feature being the inclusion of official bots (originally [announced](http://csnation.counter-strike.net/viewnews.php/5972/) in April), developed by Turtle Rock Studios' Michael Booth ( [interview](http://www.homelanfed.com/index.php?id=13555) ).  

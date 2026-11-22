@@ -2,6 +2,9 @@
 title = "[MGL] Season 3: Wednesday 30th July"
 date = 2003-07-29T23:35:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-07"]
 +++
 
 Tonight's [Gameplanet MGL](http://www.mgl.net.nz/) CS games are as follows:

@@ -1,6 +1,9 @@
 +++
 title = "Gamezone and Netaccess have upgraded to 5.2"
 date = 2000-01-20T12:00:00+13:00
+
+[taxonomies]
+archive = ["2000-01"]
 +++
 
 Gamezone and Netaccess have upgraded to 5.2. Still waiting on Jetstream, why are they always last ?

@@ -2,6 +2,9 @@
 title = "Recently Released CS Tools"
 date = 2003-09-03T10:00:00+12:00
 authors = ["SpamTin"]
+
+[taxonomies]
+archive = ["2003-09"]
 +++
 
 **Fugitive CS Script**  

@@ -2,6 +2,7 @@
 title = "Gaming - Fun or Money?"
 date = 2002-04-24T13:04:00+12:00
 authors = ["SeV"]
+aliases = ["/site.dyn/Soapbox/2.html"]
 +++
 The world gaming community is as big as it has ever been. There are literally hundreds of thousands of virtual online battlers, pitting their wits and skills against each other at any one moment during the day or night. An article I once read put gaming number three in the line of online activities today (we all know what number one is ;-) ). With this many people in one virtual place at a time makes us easy prey for the marketing slueths all looking to please the pockets of the corporate world.
 

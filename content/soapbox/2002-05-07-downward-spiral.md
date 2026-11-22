@@ -2,6 +2,7 @@
 title = "Downward Spiral"
 date = 2002-05-07T14:26:00+12:00
 authors = ["-Hamburglar-"]
+aliases = ["/site.dyn/Soapbox/3.html"]
 +++
 
 With 1.4 finally released, the time has come to reflect upon this much anticipated update. All pleasantries aside, it is in this 'Burglars humble opinion that it's certainly not what it was hyped up to be. I mean sure, it's still CS. People still consider it the #1 MP game of all time for a reason, but for me, CS hit its peak at 1.3 and it's all downhill from here...

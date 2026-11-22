@@ -1,0 +1,23 @@
++++
+title = "[MGL] Tonight's Games, Sunday 11th May"
+date = 2003-05-11T04:23:00+12:00
+authors = ["SpamTin"]
++++
+
+Tonight's [Gameplanet MGL](http://www.mgl.net.nz/) CS tournament games are as follows:
+
+**CS-Intermediate Division, Match 2**  
+
+**7:15pm** : defuse vs Impact  
+Spectate at HLTV server (A): delta.mgl.net.nz:29020
+
+**7:15pm** : C4 vs ether  
+Spectate at HLTV server (B): charlie.mgl.net.nz:29020
+
+**8:45pm** : hE vs D38  
+Spectate at HLTV server (A): delta.mgl.net.nz:29020
+
+**9:00pm** : m4h vs zpg  
+Spectate at HLTV server (B): charlie.mgl.net.nz:29020
+
+Check out MGL [Rules, Draws, Team Lists & Standings](http://www.gpforums.co.nz/showthread.php?s=&threadid=152572) and [Contact, Server & Demo Info](http://www.gpforums.co.nz/showthread.php?s=&threadid=153889) .

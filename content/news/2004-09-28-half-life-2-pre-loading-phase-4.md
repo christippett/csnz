@@ -1,0 +1,9 @@
++++
+title = "Half-Life 2 Pre-Loading Phase 4"
+date = 2004-09-28T20:37:00+12:00
+authors = ["Egor"]
++++
+
+The fourth phase of the Half-Life 2 preload begins to Steam account holders today.
+
+This will allow users to download the majority of Counter-Strike: Source in encrypted form. No purchase is required to pre-load Half-Life 2, but is required to activate the game. The moment the game is made available, those who have pre-loaded and purchased the game via Steam will be ready to start playing.

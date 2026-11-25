@@ -4,29 +4,31 @@
   <div class="post-body">
     {% if section.description %}
     <p>{{ section.description }}</p>
-    {% endif %}
-    {% if paginator is defined %}{% set list_pages = paginator.pages %}{% else %}{% set list_pages = section.pages %}{% endif %}
-    {% if list_pages | length > 0 %}
+    {% endif %} {% if paginator is defined %}{% set list_pages = paginator.pages
+    %}{% else %}{% set list_pages = section.pages %}{% endif %} {% if list_pages
+    | length > 0 %}
     <ul>
       {% for page in list_pages %}
       <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
       {% endfor %}
     </ul>
-    {% endif %}
-    {% if paginator is defined %}
-    <div class="pagination">
-      <div class="pagination-links">
-        {% if paginator.previous %}
-        <a href="{{ paginator.previous }}">&laquo; Newer</a>
-        {% endif %}
-        <span class="pagination-info">Page {{ paginator.current_index }} of {{ paginator.number_pagers }}</span>
-        {% if paginator.next %}
-        <a href="{{ paginator.next }}">Older &raquo;</a>
-        {% endif %}
-      </div>
-    </div>
-    {% endif %}
-    {{ section.content | safe }}
+    {% endif %} {{ section.content | safe }}
   </div>
+  {% if paginator is defined %}
+  <div class="pagination">
+    <div class="pagination-links">
+      {% if paginator.previous %}
+      <a href="{{ paginator.previous }}">&laquo; Newer</a>
+      {% endif %}
+      <span class="pagination-info"
+        >Page {{ paginator.current_index }} of {{ paginator.number_pagers
+        }}</span
+      >
+      {% if paginator.next %}
+      <a href="{{ paginator.next }}">Older &raquo;</a>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
 </section>
 {% endblock content %}

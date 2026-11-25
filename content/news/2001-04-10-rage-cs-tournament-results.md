@@ -3,8 +3,6 @@ title = "RAGE CS Tournament Results"
 date = 2001-04-10T17:42:00+12:00
 authors = ["Smokly"]
 
-[taxonomies]
-archive = ["2001-04"]
 +++
 
 I'd like to congradulate NST-6 for winning the RAGE tourney and beating NST-6 D team in the finals, the score is as followed:

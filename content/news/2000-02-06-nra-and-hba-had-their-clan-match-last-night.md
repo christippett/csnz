@@ -2,8 +2,6 @@
 title = "nRa and HBa had their clan match last night"
 date = 2000-02-06T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-02"]
 +++
 
 nRa and HBa had their clan match last night. HBa pretty much won by forfeit as the nRa players started disappearing on the second map.

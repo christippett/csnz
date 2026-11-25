@@ -3,8 +3,6 @@ title = "Hey you! Punk!"
 date = 2001-06-11T17:41:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 I have put PunkBuster on [Gameplanet CS (B)](http://www.cstrike.co.nz/servers.php?cstrike.gameplanet.co.nz:27016) as a trial.

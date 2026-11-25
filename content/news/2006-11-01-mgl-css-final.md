@@ -3,8 +3,6 @@ title = "MGL CSS Final"
 date = 2006-11-01T21:58:00+13:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-11"]
 +++
 
 Final will be played Wednesday 8th November from 8.30pm.  

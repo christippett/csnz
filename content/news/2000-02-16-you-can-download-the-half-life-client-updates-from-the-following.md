@@ -3,8 +3,6 @@ title = "You can download the Half-Life client updates from the following..."
 date = 2000-02-16T13:00:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-02"]
 +++
 
 You can download the Half-Life client updates from the following locations. There's different size files depending on which version of HL you already have. To check, fire up HL and look in the bottom right corner of the menu screen.

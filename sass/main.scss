@@ -367,18 +367,11 @@ article img[src*="image/gif"] {
     margin-top: 0;
 }
 
-.archive-months {
-    list-style-type: none;
-    margin: 0 0 0.75rem;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem 1.25rem;
-}
-
-.archive-count {
-    color: var(--color-gray-400);
-    font-size: 0.85rem;
+.archive-month {
+    margin: 0.75rem 0 0.25rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-grey);
 }
 
 @media (min-width: 40rem) {

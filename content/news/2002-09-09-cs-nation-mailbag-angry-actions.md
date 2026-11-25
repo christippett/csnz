@@ -3,8 +3,6 @@ title = "CS Nation mailbag: angry actions"
 date = 2002-09-09T12:44:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-09"]
 +++
 
 Well, it's not very deep, but it **is** entertaining. What's the most damage you've done while angry at CS? CS Nationers tell all...

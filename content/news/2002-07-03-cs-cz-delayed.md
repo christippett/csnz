@@ -3,8 +3,6 @@ title = "CS: CZ delayed :-/"
 date = 2002-07-03T11:14:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 Sierra and Gearbox have delayed Counter-Strike: Condition Zero's arrival yet again.

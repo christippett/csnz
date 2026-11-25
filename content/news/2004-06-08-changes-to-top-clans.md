@@ -3,8 +3,6 @@ title = "Changes to Top Clans"
 date = 2004-06-08T14:06:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **daemon.evo writes:**  

@@ -3,8 +3,6 @@ title = "Speaking of 4x4... Regestrations are open!"
 date = 2001-02-19T12:56:00+13:00
 authors = ["WizardofOz"]
 
-[taxonomies]
-archive = ["2001-02"]
 +++
 
 -HO-Nemises has informed me that the 4x4 comp is back up and running this sunday - here are the details:

@@ -3,8 +3,6 @@ title = "Gameathon Officially Announce Counterstrike as thier premiere event!"
 date = 2006-04-11T13:33:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-04"]
 +++
 
 Gameathon

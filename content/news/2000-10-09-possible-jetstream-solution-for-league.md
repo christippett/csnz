@@ -3,8 +3,6 @@ title = "Possible jetstream solution for league"
 date = 2000-10-09T01:11:00+13:00
 authors = ["N0_Sex*"]
 
-[taxonomies]
-archive = ["2000-10"]
 +++
 
 Wassup ... been a slow news week ... so here's a useless bit of info.

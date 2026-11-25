@@ -3,8 +3,6 @@ title = "Straight from the pro's"
 date = 2004-07-19T17:17:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 Gosey has recently posted an interesting article over at Schroet where he asks 32 of the best players in the world what settings they use each week. This week was all about crosshairs,  

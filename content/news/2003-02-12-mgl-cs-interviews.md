@@ -3,8 +3,6 @@ title = "MGL CS Interviews"
 date = 2003-02-12T21:37:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-02"]
 +++
 
 cl_stzinterview "1" ryder brings you tha goodies:  

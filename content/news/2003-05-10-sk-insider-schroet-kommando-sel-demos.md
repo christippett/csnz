@@ -3,8 +3,6 @@ title = "'SK Insider' & Schroet Kommando SEL Demos"
 date = 2003-05-10T00:06:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-05"]
 +++
 
 [Schroet Kommando](http://www.schroet.com/) have just opened [SK Insider](http://www.schroet.com/insider.php) , a 'paid members only' website section along the lines of [gamers.nu](http://gamers.nu/) 's:

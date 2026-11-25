@@ -3,8 +3,6 @@ title = "GameCam v1.1 Final"
 date = 2004-06-05T13:27:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

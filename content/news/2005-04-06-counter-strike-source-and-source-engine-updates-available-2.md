@@ -3,8 +3,6 @@ title = "Counter-Strike: Source and Source Engine updates available"
 date = 2005-04-06T12:23:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-04"]
 +++
 
 **Valve writes:**  

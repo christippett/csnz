@@ -3,8 +3,6 @@ title = "[MGL] Season 3: Sunday 5th October"
 date = 2003-10-05T03:05:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 Tonight's [MGL](http://www.mgleague.co.nz/) Semis/Finals are as follows:

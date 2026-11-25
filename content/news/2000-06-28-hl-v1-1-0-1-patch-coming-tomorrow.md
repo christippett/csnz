@@ -3,8 +3,6 @@ title = "HL v1.1.0.1 Patch Coming Tomorrow"
 date = 2000-06-28T14:43:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-06"]
 +++
 
 Valve will be releasing another update to Half-Life, v1.1.0.1, tomorrow at 6 a.m. NZT.

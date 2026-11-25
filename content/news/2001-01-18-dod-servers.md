@@ -3,8 +3,6 @@ title = "DOD Servers"
 date = 2001-01-18T14:37:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-01"]
 +++
 
 There's a couple of NZ Day Of Defeat servers up:

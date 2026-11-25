@@ -3,8 +3,6 @@ title = "Militia2 Movie Released"
 date = 2002-08-11T14:26:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 *Militia2* is the 29 minute sequel to the very popular cs_militia1 movie. You can [download Militia1 here](http://csnation.counter-strike.net/comments.php?id=4360&hide=true) . The direction, production, and musical talent comes from The_Family_God ( [interview](http://csnation.counter-strike.net/articles.php/52/) ).  

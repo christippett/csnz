@@ -3,8 +3,6 @@ title = "'The Future of Counter-Strike' Article"
 date = 2002-07-17T13:27:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 As though that's not enough CS news for one day, here's an article concerning [The Future of Counter-Strike](http://www.halflife.org/articles/viewarticle.php?id=30) .  

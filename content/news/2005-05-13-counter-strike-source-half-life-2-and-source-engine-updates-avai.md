@@ -3,8 +3,6 @@ title = "Counter-Strike: Source, Half-Life 2 and Source Engine updates available
 date = 2005-05-13T19:36:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-05"]
 +++
 
 **Valve writes:**  

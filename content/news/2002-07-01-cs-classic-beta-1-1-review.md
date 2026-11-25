@@ -3,8 +3,6 @@ title = "CS-Classic beta 1.1. review"
 date = 2002-07-01T13:31:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 Rizzuh from CS Nation [reviews](http://csnation.counter-strike.net/articles.php/61/) CS-Classic beta 1.1.

@@ -3,8 +3,6 @@ title = "4x4 CS Competition"
 date = 2000-07-17T15:02:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-07"]
 +++
 
 HO-Nemises writes:

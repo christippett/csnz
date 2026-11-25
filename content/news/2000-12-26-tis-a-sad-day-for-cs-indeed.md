@@ -3,8 +3,6 @@ title = "'tis a sad day for CS indeed ..."
 date = 2000-12-26T04:55:00+13:00
 authors = ["N0_Sex*"]
 
-[taxonomies]
-archive = ["2000-12"]
 +++
 
 One of the greatest CS mappers, NOTH1NG, took his own life on the 7th of December 2000 ... he will be greatly missed by all, and his works (cs_siege and cs_docks) will long be remembered as two of the greatest cs mapping works ever.

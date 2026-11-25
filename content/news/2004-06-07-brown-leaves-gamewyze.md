@@ -3,8 +3,6 @@ title = "browN leaves GameWyze"
 date = 2004-06-07T21:50:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

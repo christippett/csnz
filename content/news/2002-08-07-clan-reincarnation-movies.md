@@ -3,8 +3,6 @@ title = "Clan Reincarnation Movies"
 date = 2002-08-07T10:29:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 [Reincarnation](http://reincarnation.moo.no/) is currently ranked as number one in the [Norwegian CB ladder](http://www.clanbase.com/rating.php?lid=221) .

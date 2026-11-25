@@ -3,8 +3,6 @@ title = "PrivatePlayers 0.10 & Matrix Jump Mod Extreme (For Servers)"
 date = 2002-09-08T17:05:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-09"]
 +++
 
 **PrivatePlayers 0.10**  

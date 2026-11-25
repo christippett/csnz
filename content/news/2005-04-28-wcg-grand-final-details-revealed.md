@@ -3,8 +3,6 @@ title = "WCG Grand Final details revealed"
 date = 2005-04-28T01:09:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-04"]
 +++
 
 International Cyber Marketing, the global organiser of the World Cyber Games (WCG), today officially announced the schedule and venue of the 2005 Grand Final in Singapore.

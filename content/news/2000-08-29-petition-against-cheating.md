@@ -3,8 +3,6 @@ title = "Petition Against Cheating"
 date = 2000-08-29T17:08:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-08"]
 +++
 
 An "aimbot" for CS was released recently. It works by using custom player skins with bright blue heads. The aimbot seeks the blue colour.

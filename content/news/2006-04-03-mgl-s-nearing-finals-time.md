@@ -3,8 +3,6 @@ title = "MGL:S Nearing Finals Time"
 date = 2006-04-03T19:51:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-04"]
 +++
 
 Well Moving into the final round of pool play with some teams having already secured a place in the play offs Inflixi, Boneshot and carnage all top their groups with 100% winning records

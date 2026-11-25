@@ -3,8 +3,6 @@ title = "bds Interview"
 date = 2003-09-03T10:03:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 ESReality has [interviewed Andreas 'bds' Thorstensson](http://esreality.com/?a=post&id=486734&flat=yes) .  

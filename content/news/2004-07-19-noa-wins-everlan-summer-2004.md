@@ -3,8 +3,6 @@ title = "NoA wins everLAN Summer 2004"
 date = 2004-07-19T17:10:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 After their recently poor performance at the ESWC in France. NoA have lifted their performance and took out the everLAN Summer 2004 Tournament.  

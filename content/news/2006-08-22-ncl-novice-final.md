@@ -3,8 +3,6 @@ title = "NCL Novice FINAL"
 date = 2006-08-22T19:47:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-08"]
 +++
 
 *WHEN:* Wednesday 23rd

@@ -3,8 +3,6 @@ title = "Australian WCG final venue announced"
 date = 2005-09-18T23:30:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-09"]
 +++
 
 ![Australian WCG final venue announced](/images/news/25cc3b5abb46.jpg)

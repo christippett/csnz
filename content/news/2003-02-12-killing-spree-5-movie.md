@@ -3,8 +3,6 @@ title = "Killing Spree 5 movie"
 date = 2003-02-12T21:31:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-02"]
 +++
 
 goseY & matrix bring you number 5 in the quality Killing Spree series...  

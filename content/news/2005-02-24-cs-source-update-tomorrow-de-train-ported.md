@@ -3,8 +3,6 @@ title = "CS Source update tomorrow, de_train ported"
 date = 2005-02-24T14:21:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-02"]
 +++
 
 **Valve writes:**  

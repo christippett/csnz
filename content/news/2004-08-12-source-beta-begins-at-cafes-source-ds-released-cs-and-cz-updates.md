@@ -3,8 +3,6 @@ title = "Source Beta begins at cafes, Source DS released, CS and CZ updates rele
 date = 2004-08-12T11:52:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

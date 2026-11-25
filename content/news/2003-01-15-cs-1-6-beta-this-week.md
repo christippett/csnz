@@ -3,8 +3,6 @@ title = "CS 1.6 BETA this week"
 date = 2003-01-15T17:19:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-01"]
 +++
 
 Valve have announced that the BETA of CS v1.6 will be released on Thursday in the USA (which probably means sometime Friday here).

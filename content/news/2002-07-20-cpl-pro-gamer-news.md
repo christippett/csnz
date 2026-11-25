@@ -3,8 +3,6 @@ title = "CPL/ Pro-gamer news"
 date = 2002-07-20T12:31:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 [Domain of Games](http://www.domainofgames.com/) reports that Team Nordic, famed for winning CPL Cologne and most recently #1 seed at CPL Summer, has changed their name from Nordic to eSu.swe, eSports-united Sweden, the namesake of who they are sponsored by.

@@ -3,8 +3,6 @@ title = "SK do Sydney"
 date = 2006-02-23T23:29:00+13:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2006-02"]
 +++
 
 It has been announced that Schroet Kommando (sweden) are going to be playing exhibition matches in Sydney against top Australian clans, in order to help advertise ATi's successfull line of hardware.

@@ -3,8 +3,6 @@ title = "Counter-Strike: Source Beta Opens"
 date = 2004-08-19T14:08:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

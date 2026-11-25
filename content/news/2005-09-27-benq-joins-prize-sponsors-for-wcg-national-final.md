@@ -3,8 +3,6 @@ title = "BenQ joins prize sponsors for WCG national final"
 date = 2005-09-27T18:32:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-09"]
 +++
 
 ![BenQ joins prize sponsors for WCG national final](/images/news/688b1e93787a.jpg)

@@ -3,8 +3,6 @@ title = "AUS vs NZ CS: Source International Series 2007"
 date = 2007-06-10T14:01:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-06"]
 +++
 
 ![](/images/news/c54a35829f7a.jpg)

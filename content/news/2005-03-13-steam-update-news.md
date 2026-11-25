@@ -3,8 +3,6 @@ title = "Steam Update News"
 date = 2005-03-13T00:10:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-03"]
 +++
 
 **Valve writes:**  

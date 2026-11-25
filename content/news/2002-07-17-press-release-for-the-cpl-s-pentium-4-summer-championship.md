@@ -3,8 +3,6 @@ title = "Press Release for the CPL's Pentium 4 Summer Championship"
 date = 2002-07-17T13:32:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 The following online publications are carrying the CPL Pentium 4 Summer Event press release: CBS MarketWatch, CNET.com, News.com, DallasNews.com, Finance Canada, Lycos, NBC6.com, NewsAlert.com, PR Newswire, Silicon Valley Business Ink, TheEagle.com, Yahoo! and others. Yikes.  

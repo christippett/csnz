@@ -3,8 +3,6 @@ title = "Australia vs New Zealand CS Source International Series FINAL"
 date = 2007-07-01T18:43:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-07"]
 +++
 
 **Australia vs New Zealand CS Source International Series FINAL**  

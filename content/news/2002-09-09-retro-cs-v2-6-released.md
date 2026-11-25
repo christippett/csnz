@@ -3,8 +3,6 @@ title = "Retro-CS v2.6 released"
 date = 2002-09-09T12:42:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-09"]
 +++
 
 A new version of the oldsk00l CS mod " [Retro-CS](http://www.retro-cs.com/) " has been released today.

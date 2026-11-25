@@ -3,8 +3,6 @@ title = "Valve successful in cyber cafe lawsuit"
 date = 2004-11-30T21:28:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2004-11"]
 +++
 
 Vivendi Universal Games has lost an initial legal dispute with Half-Live developer Valve over its authority to distribute games to Internet cafes.

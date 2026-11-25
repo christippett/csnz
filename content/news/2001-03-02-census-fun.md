@@ -3,8 +3,6 @@ title = "Census fun"
 date = 2001-03-02T18:07:00+13:00
 authors = ["ToiletDuck"]
 
-[taxonomies]
-archive = ["2001-03"]
 +++
 
 I've been emailed this a couple of times over the past few days and it seems like a fun idea for the census we will all be filling in next week:

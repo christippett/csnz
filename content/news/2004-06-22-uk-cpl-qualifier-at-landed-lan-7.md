@@ -3,8 +3,6 @@ title = "UK CPL Qualifier at Landed LAN 7"
 date = 2004-06-22T21:36:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 This weekend, the UK CPL Qualifier will be taking place at Landed LAN 7 in Oxford. The teams will be battling it out for a place in the up coming CPL Summer tournament. By looking at the registered teams, it looks like there will be some very intense battles this weekend.

@@ -3,8 +3,6 @@ title = "Exclusive Announcement"
 date = 2004-06-03T10:18:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

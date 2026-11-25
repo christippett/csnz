@@ -3,8 +3,6 @@ title = "What's new in CS 1.4"
 date = 2002-04-23T12:38:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2002-04"]
 +++
 
 [CS Nation](http://csnation.counter-strike.net/) have a copy of the ChangeLog from the HL 1109 Linux Dedicated Server Release Candidate 1. It looks like this:  

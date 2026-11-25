@@ -3,8 +3,6 @@ title = "HL2 Specs Revealed"
 date = 2004-07-14T11:24:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 Over at [Eurogamer.net](http://www.eurogamer.net/) they have reported that Gabe Newell has revealed the minimum hardware specifications to run Half-Life 2.

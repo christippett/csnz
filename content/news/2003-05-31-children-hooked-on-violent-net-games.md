@@ -3,8 +3,6 @@ title = "\"Children hooked on violent Net games\""
 date = 2003-05-31T15:31:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-05"]
 +++
 
 An [article](http://www.stuff.co.nz/stuff/0,2106,2512721a10,00.html) in this weekend's Dominion Post describes the tale of two 13-year old gamers who were arrested this week after being caught stealing from taxis, in order to pay for Internet cafe time, apparently to play Counter-Strike.

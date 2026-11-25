@@ -3,8 +3,6 @@ title = "Counter-Strike Source Beta 1 coming soon"
 date = 2004-07-08T11:35:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 **From:** [Computergames.ro](http://www.computergames.ro/) / [GamersHell](http://www.gamershell.com/news_BCounter-StrikeSourceBBe.shtml)

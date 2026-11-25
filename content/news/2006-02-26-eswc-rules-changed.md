@@ -3,8 +3,6 @@ title = "ESWC rules changed"
 date = 2006-02-26T03:01:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2006-02"]
 +++
 
 Games-Services, organiser of the Electronic Sports World Cup, has changed its rules on qualification at national preliminary events.  

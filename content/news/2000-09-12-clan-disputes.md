@@ -3,8 +3,6 @@ title = "Clan disputes"
 date = 2000-09-12T22:23:00+12:00
 authors = ["ToiletDuck"]
 
-[taxonomies]
-archive = ["2000-09"]
 +++
 
 Over the past couple of days there have been a number of problems between various clans over misconduct, sportsmanship etc

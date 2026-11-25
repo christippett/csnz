@@ -3,8 +3,6 @@ title = "HLTV For WCG Today"
 date = 2004-09-19T10:33:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 HLTV is available for today's WCG NZ Preliminary games. This last day of the tournament sees the teams pitted against each other in single elimination to find the winners.

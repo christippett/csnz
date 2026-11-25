@@ -3,8 +3,6 @@ title = "Counter-Strike: Source International Series Wrapup"
 date = 2006-05-22T09:51:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-05"]
 +++
 
 Australia Take the series 2-1 with a strong performance over a NZ team without px|simcore however the more than capable

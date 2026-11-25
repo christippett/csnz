@@ -3,8 +3,6 @@ title = "[MGL] Summer Season 2003 Starts This Week"
 date = 2003-11-02T22:08:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-11"]
 +++
 
 The [Multiplayer Games League](http://www.mgleague.co.nz/) is kicking off again this week! 'MGL Summer' is a scaled down event, featuring 2 standard CS divisions and a standalone tourney.

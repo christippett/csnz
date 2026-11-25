@@ -3,8 +3,6 @@ title = "Parallax, FZer0, XeqtR, Midway and MegatoN Interviews"
 date = 2003-10-05T06:37:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 ![PX-WCGqual](/images/news/5321879c8ddc.jpg) **Clan Parallax**  

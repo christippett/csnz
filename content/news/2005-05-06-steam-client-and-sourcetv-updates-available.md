@@ -3,8 +3,6 @@ title = "Steam client and SourceTV updates available"
 date = 2005-05-06T10:35:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-05"]
 +++
 
 **Valve writes:**  

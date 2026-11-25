@@ -3,8 +3,6 @@ title = "Further on the Crazy Mouse Mod"
 date = 2000-12-11T13:11:00+13:00
 authors = ["WizardofOz"]
 
-[taxonomies]
-archive = ["2000-12"]
 +++
 
 [Rob from the article](mailto:extreme-ice@extreme-ice.alchemyzone.com) turned up in the [comments thread](http://www.cstrike.co.nz/ktalk/976431213,77141,.shtml) . Here is what he had to say:

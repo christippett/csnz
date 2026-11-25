@@ -3,8 +3,6 @@ title = "Condition Zero interview"
 date = 2002-06-26T17:09:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-06"]
 +++
 
 [Cool Guys Krew](http://www.coolguyskrew.co.uk/) has typed up a short Q&A with Randy Pitchford in the latest PC Zone, a British UK gaming magazine. The Q&A was taken from E3 in May.

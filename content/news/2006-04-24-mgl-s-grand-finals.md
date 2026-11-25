@@ -3,8 +3,6 @@ title = "MGL:S GRAND FINALS"
 date = 2006-04-24T19:43:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-04"]
 +++
 
 Congrats to the teams that have made it thru to the grand final the draw is as follow  

@@ -3,8 +3,6 @@ title = "Team 3D on ESPN"
 date = 2004-06-01T20:34:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

@@ -3,8 +3,6 @@ title = "NZWCG Scorebots."
 date = 2004-09-17T22:30:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 New Zealand WCG Scorebots are LIVE in #wcg.cs1 and #wcg.cs2 on Quakenet! Special thanks to rezin for setting them up, I know the community would love to hug you!  

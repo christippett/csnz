@@ -3,8 +3,6 @@ title = "Calling all stoners!!!"
 date = 2001-06-12T21:44:00+12:00
 authors = ["RzA"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 ![](/images/news/5bf94b71b82f.jpg) *breaking news from our hit reporter Hamburglar*  

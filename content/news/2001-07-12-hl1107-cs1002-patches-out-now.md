@@ -3,8 +3,6 @@ title = "HL1107 / CS1002 Patches Out Now"
 date = 2001-07-12T10:30:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-07"]
 +++
 
 The latest Half-Life update has been released. There is very little new in this patch; the main new feature is the AutoUpdate system, and Deathmatch Classic is now forced on everyone, like TFC.

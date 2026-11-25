@@ -3,8 +3,6 @@ title = "Legacy Week 5"
 date = 2001-08-27T16:04:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-08"]
 +++
 
 Here are this week's upcoming [Legacy](http://legacy.gamer.net.nz/) matches:

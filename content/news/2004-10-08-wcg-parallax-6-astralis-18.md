@@ -3,8 +3,6 @@ title = "WCG: Parallax 6, Astralis 18"
 date = 2004-10-08T08:40:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-10"]
 +++
 
 Parallax just played their first WCG match in San Francisco against one of the world's top 10 teams, Astralis from Finland, on de_dust2.  

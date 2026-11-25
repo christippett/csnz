@@ -3,8 +3,6 @@ title = "New SEAL Model Shots"
 date = 2000-07-20T21:25:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-07"]
 +++
 
 Blatantly ripped from the official site, [counter-strike.net](http://www.counter-strike.net/) :

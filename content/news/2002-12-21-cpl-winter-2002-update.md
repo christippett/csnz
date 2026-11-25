@@ -3,8 +3,6 @@ title = "CPL Winter 2002 Update"
 date = 2002-12-21T15:27:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-12"]
 +++
 
 The most extensive coverage of CPL Winter 2002 can be found [here at SoGamed](http://www.sogamed.com/features.php?id=31&page=1) . There's also an *excellent* webpage bringing lots of coverage together here at Swedish gaming site [Loading Magazine](http://cpl.loading.se/) .  

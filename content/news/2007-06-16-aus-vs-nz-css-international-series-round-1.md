@@ -3,8 +3,6 @@ title = "AUS vs NZ CSS International Series Round 1"
 date = 2007-06-16T22:38:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-06"]
 +++
 
 ![](/images/news/c54a35829f7a.jpg)

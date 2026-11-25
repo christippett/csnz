@@ -3,8 +3,6 @@ title = "America's Army release dates & info"
 date = 2002-07-11T12:23:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 - Community Servers: By next Monday, AA will release tools to stand-up official community servers. This new community game server kit will provide the means by which registered users can stand up their own credited game servers, which will register your completed missions on the Authentication system.

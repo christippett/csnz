@@ -2,8 +2,6 @@
 title = "The GiG clan server has been booked by ]vec[ for clan practice..."
 date = 2000-01-29T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-01"]
 +++
 
 The GiG clan server has been booked by ]vec[ for clan practice tomorrow between 1600 and 1800 hours. Only ]vec[ clan members will be able to connect while they have the server. If you wish to book this server for a clan match or practice, just ICQ me with when you would like to book it.

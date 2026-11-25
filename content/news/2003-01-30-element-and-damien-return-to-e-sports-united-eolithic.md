@@ -3,8 +3,6 @@ title = "Element and Damien return to e.sports*united-eoLithic"
 date = 2003-01-30T13:47:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-01"]
 +++
 
 A few days ago, a poll by [ESReality](http://www.esreality.com/) , [cached](http://cached.net/) , [ClanBase](http://www.clanbase.com/) , [cyberfight](http://cyberfight.org/) and [shackES](http://www.shackes.com/) choose the top [CS Players of 2002](http://www.esreality.com/?a=post&id=302197) . Element from GoL topped the list.

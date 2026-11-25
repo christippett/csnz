@@ -3,8 +3,6 @@ title = "HalfIRC - Chat on IRC while you play"
 date = 2001-09-10T15:10:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-09"]
 +++
 
 Talk about leet. This tiny little proggy, when combined with [mIRC](http://www.mirc.co.uk/) , let's you chat on IRC while you're playing Half-Life.

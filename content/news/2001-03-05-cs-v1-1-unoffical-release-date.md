@@ -3,8 +3,6 @@ title = "CS V1.1 unoffical release date"
 date = 2001-03-05T16:54:00+13:00
 authors = ["ToiletDuck"]
 
-[taxonomies]
-archive = ["2001-03"]
 +++
 
 I saw on CSNation some news about CS V1.1's release date and other possible changes.

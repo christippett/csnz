@@ -3,8 +3,6 @@ title = "CS vs FLF. FLF 38, CS 36. FLF wins."
 date = 2000-12-11T13:31:00+13:00
 authors = ["WizardofOz"]
 
-[taxonomies]
-archive = ["2000-12"]
 +++
 
 Well hey, I actually got up early today, so I have time to post news!  

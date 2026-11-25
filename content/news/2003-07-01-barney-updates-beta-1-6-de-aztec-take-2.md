@@ -3,8 +3,6 @@ title = "Barney Updates BETA 1.6 de_aztec - Take #2"
 date = 2003-07-01T23:24:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-07"]
 +++
 
 [Barney's World](http://csnation.counter-strike.net/barney/) has Narby's latest updates to aztec:

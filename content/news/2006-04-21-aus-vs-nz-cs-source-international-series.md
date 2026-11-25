@@ -3,8 +3,6 @@ title = "AUS vs NZ CS: Source International Series"
 date = 2006-04-21T12:44:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-04"]
 +++
 
 The Australia versus New Zealand CS:Source International Online Series commences this weekend. The competition consists of an Australian all-star team versus our New Zealand all-star team.

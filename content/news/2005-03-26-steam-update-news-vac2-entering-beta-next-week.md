@@ -3,8 +3,6 @@ title = "Steam Update News: VAC2 entering beta next week"
 date = 2005-03-26T22:14:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-03"]
 +++
 
 **Valve writes:**  

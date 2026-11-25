@@ -3,8 +3,6 @@ title = "CPL Ditches Q3A for CS"
 date = 2001-03-16T11:12:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-03"]
 +++
 
 Whoa!

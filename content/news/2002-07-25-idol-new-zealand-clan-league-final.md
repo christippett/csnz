@@ -3,8 +3,6 @@ title = "Idol New Zealand Clan League Final"
 date = 2002-07-25T20:55:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 GE> has won against xsv. ' in the final of Idol.

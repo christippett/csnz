@@ -3,8 +3,6 @@ title = "WCG Trans-Tasman challenge next weekend"
 date = 2005-05-28T01:51:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-05"]
 +++
 
 The inaugural Trans-Tasman challenge event for the [World Cyber Games](http://www.worldcybergames.com/) takes place in Sydney next week as the e-Blacks take on Australia at City Hunter in a number of games on PC and Xbox.

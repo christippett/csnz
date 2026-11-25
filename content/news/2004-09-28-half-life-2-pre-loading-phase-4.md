@@ -3,8 +3,6 @@ title = "Half-Life 2 Pre-Loading Phase 4"
 date = 2004-09-28T20:37:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 The fourth phase of the Half-Life 2 preload begins to Steam account holders today.

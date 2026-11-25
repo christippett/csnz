@@ -3,8 +3,6 @@ title = "NZGN 4x4 Competition Results"
 date = 2001-02-18T23:31:00+13:00
 authors = ["WizardofOz"]
 
-[taxonomies]
-archive = ["2001-02"]
 +++
 
 The NZGN 4x4 Competition was won by [DOG] made up of:

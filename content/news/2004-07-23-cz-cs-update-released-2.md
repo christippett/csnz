@@ -3,8 +3,6 @@ title = "CZ, CS Update Released"
 date = 2004-07-23T13:59:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 **Cliffe writes:**  

@@ -3,8 +3,6 @@ title = "Gaming 'is good for you'"
 date = 2003-02-13T14:02:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-02"]
 +++
 
 The BBC has a story this morning about a new report by social researchers, who suggest that online games like CS are more complex than people think and "even have positive aspects".  

@@ -3,8 +3,6 @@ title = "Cyberathlete Gets Six Figures"
 date = 2001-09-07T12:46:00+12:00
 authors = ["RzA"]
 
-[taxonomies]
-archive = ["2001-09"]
 +++
 
 **"Move over, NFL stars - here comes 'cyberathletes'"** was the headline in the Boston Globe report..

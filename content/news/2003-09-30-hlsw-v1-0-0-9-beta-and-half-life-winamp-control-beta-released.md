@@ -3,8 +3,6 @@ title = "HLSW v1.0.0.9 Beta and Half-Life Winamp Control BETA Released"
 date = 2003-09-30T02:17:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 ![HLSWlogo](/images/news/57282081c27c.jpg) **HLSW v1.0.0.9 Beta**  

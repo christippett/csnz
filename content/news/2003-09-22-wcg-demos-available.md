@@ -3,8 +3,6 @@ title = "WCG Demos Available"
 date = 2003-09-22T22:42:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 Demos for all WCG 2003 NZ Qualifier matches are now available. The demos are linked from the [CS Draw](http://www.worldcybergames.co.nz/pg.dyn/Events/CS/Draw/) pages.

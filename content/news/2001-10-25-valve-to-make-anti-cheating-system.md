@@ -3,8 +3,6 @@ title = "Valve to make anti-cheating system"
 date = 2001-10-25T16:02:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-10"]
 +++
 
 Valve are going to be integrating their own anti-cheating system into the next version of Half-Life.

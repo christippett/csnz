@@ -3,8 +3,6 @@ title = "CPL Preview"
 date = 2002-07-17T13:34:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 "Will the US or Europe take this one home? Is SK.sca overrated or underrated? Can Nordic Division get their teamplay ready in time? Is TSO really the strategy powerhouse so many say they are?"  

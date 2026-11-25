@@ -3,8 +3,6 @@ title = "New Zealand Knocked Out"
 date = 2002-11-01T18:22:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2002-11"]
 +++
 
 Team Reality put up a valiant effort at the WCG 2002, but have sadly now been knocked out of the tournament, after suffering a narrow defeat to the Czech Republic today, on de_dust2.

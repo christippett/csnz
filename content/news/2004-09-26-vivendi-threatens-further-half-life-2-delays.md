@@ -3,8 +3,6 @@ title = "Vivendi threatens further Half-Life 2 delays"
 date = 2004-09-26T20:01:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 Following up on [a story](http://www.gameplanet.co.nz/mag.dyn/News/8314.html) last week, GameSpot has [revealed](http://www.gamespot.com/news/2004/09/24/news_6108100.html) new information in the ongoing court battle between *Half-Life 2* developer Valve and publisher Vivendi Universal Games (VUG) that shows VUG has the right to delay the release of Half-Life 2 by up to six months.

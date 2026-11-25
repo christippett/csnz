@@ -3,8 +3,6 @@ title = "ScreaM Interviewed"
 date = 2004-06-01T16:52:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **daemon.evo writes:**  

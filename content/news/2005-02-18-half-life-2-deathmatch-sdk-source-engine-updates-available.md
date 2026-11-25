@@ -3,8 +3,6 @@ title = "Half-Life 2: Deathmatch, SDK, Source Engine Updates Available"
 date = 2005-02-18T22:23:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-02"]
 +++
 
 **Valve writes:**  

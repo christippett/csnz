@@ -3,8 +3,6 @@ title = "GotGames AUS Source Comp"
 date = 2006-08-24T18:21:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-08"]
 +++
 
 Gotgames.com.au source comp kicks off tonight with New Zealands 'New Type' playing the winner of the wildcard comp 'Catchon' on de_dust2

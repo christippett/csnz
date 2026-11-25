@@ -3,8 +3,6 @@ title = "The Ship Mod for Half-Life"
 date = 2004-07-15T09:39:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 Outerlight, a Scottish based game developer, has announced the release of a prototype of the title currently in production - *The Ship* - as a free downloadable Half-Life mod.  

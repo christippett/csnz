@@ -3,8 +3,6 @@ title = "Altec Lansing sponsors Counter-Strike at WCG national final"
 date = 2005-09-25T12:32:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-09"]
 +++
 
 ![Altec Lansing sponsors Counter-Strike at WCG national final](/images/news/e10fae06926b.jpg)

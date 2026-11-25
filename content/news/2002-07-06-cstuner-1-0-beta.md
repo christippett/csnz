@@ -3,8 +3,6 @@ title = "CSTuner 1.0 Beta"
 date = 2002-07-06T12:03:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 [greenrul], creator of [CSConfigurator](http://www.csconfigurator.com/) (CSC) has released a beta version of CSTuner. This shareware is fully stable but doesn't have all the features the final version will. Download CSTuner [right here](http://www.greensoftline.com/files/cstuner01.exe) . Here are a few screenshots:

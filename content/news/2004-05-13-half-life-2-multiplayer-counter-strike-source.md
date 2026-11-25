@@ -3,8 +3,6 @@ title = "Half-Life 2 Multiplayer = Counter-Strike Source"
 date = 2004-05-13T11:46:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-05"]
 +++
 
 **Update** A massive 664MB, full quality, 30 minute version of the video is now available, showing also the demo from the Vivendi stand at E3. [Download now!](http://downloads.gameplanet.co.nz/dl.dyn/Files/3344.html)

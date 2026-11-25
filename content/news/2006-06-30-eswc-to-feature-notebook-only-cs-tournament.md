@@ -3,8 +3,6 @@ title = "ESWC to feature notebook-only CS tournament"
 date = 2006-06-30T04:00:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2006-06"]
 +++
 
 For the first time in the event's history, this year's Electronic Sports World Cup will include a Counter-Strike tournament played purely on notebook PCs. Nvidia and leading performance notebook provider AsusTeK Computer Inc. have teamed up to show the world that their latest generation of laptop technology offers gamers a real alternative to desktop PCs.

@@ -3,8 +3,6 @@ title = "COL's Big Announcement"
 date = 2004-06-03T10:21:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

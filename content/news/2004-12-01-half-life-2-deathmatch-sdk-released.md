@@ -3,8 +3,6 @@ title = "Half-Life 2 Deathmatch, SDK released"
 date = 2004-12-01T19:06:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-12"]
 +++
 
 Following up on earlier reports, Valve has now released Half-Life 2 Deathmatch (HL2DM), the official multiplayer deathmatch mod for Half-Life 2, along with the Half-Life 2 Software Development Kit (SDK) which allows anyone to make mods for the game.

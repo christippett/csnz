@@ -3,8 +3,6 @@ title = "Bikini Hangout CS Mapping Contest"
 date = 2003-05-08T19:55:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-05"]
 +++
 
 The [Bikini Hangout CS Mapping Contest](http://www.bikinihangout.com/special_features/game_master/index.asp) ran from December 2 2002 to April 14 2003. Here's your chance to choose from the top 10 submissions and help determine the winner of the competition by [voting in the CS Central forum poll](http://www.cscentral.com/forums/showthread.php?threadid=15961) (it takes a couple of seconds to register).

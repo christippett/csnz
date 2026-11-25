@@ -3,8 +3,6 @@ title = "ReFscan anti-cheat interview"
 date = 2002-07-07T12:17:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 [UK Terrorist](http://www.ukterrorist.com/) recently interviewed [Anisty](http://www.ukterrorist.com/interviews/general/refscan/) , the Head Coder of [ReFscan](http://xtragaming.com/refscan/) , a new anti-cheat program developed for Counter-Strike with a less than conventional method of tackling the problem of cheating:

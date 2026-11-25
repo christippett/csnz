@@ -2,8 +2,6 @@
 title = "Nice to see that Jetstream has upgraded to 5.2"
 date = 2000-01-22T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-01"]
 +++
 
 Nice to see that Jetstream has upgraded to 5.2. Some people have been saying that 5.2 is more laggy, but I have not noticed any difference from the last release. Here's a post from the [cs forums](http://bbs.counter-strike.net/cgi-bin/Ultimate.cgi) by Lestat.

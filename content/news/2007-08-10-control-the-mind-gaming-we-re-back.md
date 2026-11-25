@@ -3,8 +3,6 @@ title = "Control The Mind Gaming - We're back."
 date = 2007-08-10T18:54:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-08"]
 +++
 
 ![](/images/news/a25ea738da2c.png)  

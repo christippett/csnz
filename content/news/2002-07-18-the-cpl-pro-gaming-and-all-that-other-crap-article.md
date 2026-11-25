@@ -3,8 +3,6 @@ title = "'The CPL, Pro Gaming, And All That Other Crap' Article"
 date = 2002-07-18T11:29:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 Columnist Fred from [XSReality](http://www.xsreality.com/) has written something rather different from the usual articles on professional gaming. It's called [The CPL, Pro Gaming, And All That Other Crap](http://www.xsreality.com/?a=post&page=1&id=198529) and provides the cynic's view of pro-gaming.

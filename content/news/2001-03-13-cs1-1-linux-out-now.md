@@ -3,8 +3,6 @@ title = "CS1.1 Linux out now"
 date = 2001-03-13T14:35:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-03"]
 +++
 
 Server admins will want to download the CS1.1 Linux server files:  

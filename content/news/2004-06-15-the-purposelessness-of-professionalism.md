@@ -3,8 +3,6 @@ title = "The Purposelessness of Professionalism"
 date = 2004-06-15T23:00:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 GotFrag? guest writer Brian "voodoo" Mann recently wrote a very long piece about Professional Counter-Strike.

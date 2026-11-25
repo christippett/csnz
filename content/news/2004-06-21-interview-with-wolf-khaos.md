@@ -3,8 +3,6 @@ title = "Interview with =WOLF=KhAoS"
 date = 2004-06-21T21:25:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 More juicy interviews for your reading pleasure!  

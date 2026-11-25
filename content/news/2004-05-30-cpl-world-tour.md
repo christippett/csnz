@@ -3,8 +3,6 @@ title = "CPL World Tour!"
 date = 2004-05-30T10:50:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-05"]
 +++
 
 **Lemming writes:**  

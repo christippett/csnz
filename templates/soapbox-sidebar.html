@@ -5,10 +5,8 @@
     <a href="{{ soapbox.permalink }}">SOAPBOX</a>
   </div>
   <div class="rightbar-body">
-    {% set_global shown = 0 %} {% for item in soapbox.pages %} {% set item_ym =
-    item.date | date(format="%Y-%m", timezone="Pacific/Auckland") %} {% if
-    (archive_ym is not defined or item_ym <= archive_ym) and shown < 5 %} {%
-    set_global shown = shown + 1 %}
+    {% set_global shown = 0 %} {% for item in soapbox.pages %} {% if shown < 5 %}
+    {% set_global shown = shown + 1 %}
     <div class="soapbox-item">
       <a class="soapbox-title" href="{{ item.permalink }}">{{ item.title }}</a>
       <div class="soapbox-meta">

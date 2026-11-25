@@ -3,8 +3,6 @@ title = "WCG national final to be held at Media Design School"
 date = 2005-08-05T15:11:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-08"]
 +++
 
 The 2005 national preliminary final of the World Cyber Games will be held at Media Design School in Queen St, Auckland from Friday, 30 September to Sunday, 2 October.

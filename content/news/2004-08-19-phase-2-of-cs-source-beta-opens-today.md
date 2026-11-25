@@ -3,8 +3,6 @@ title = "Phase 2 of CS: Source Beta Opens Today"
 date = 2004-08-19T12:20:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-08"]
 +++
 
 **Jess Cliffe writes:**  

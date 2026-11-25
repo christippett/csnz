@@ -3,8 +3,6 @@ title = "Bullseye Rakes It In"
 date = 2004-06-04T16:55:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

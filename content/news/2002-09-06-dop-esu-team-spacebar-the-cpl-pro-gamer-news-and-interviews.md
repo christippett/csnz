@@ -3,8 +3,6 @@ title = "DoP, esu, Team Spacebar & the CPL - Pro-gamer News and Interviews"
 date = 2002-09-06T14:21:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-09"]
 +++
 
 **DoP**  

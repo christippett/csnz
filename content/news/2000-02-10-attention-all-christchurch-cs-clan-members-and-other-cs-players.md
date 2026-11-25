@@ -2,8 +2,6 @@
 title = "Attention all Christchurch CS Clan Members and other CS players"
 date = 2000-02-10T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-02"]
 +++
 
 Attention all Christchurch CS Clan Members and other CS players. [THC] are currently organizing monthly LAN parties at Rydges Hotel (CHCH), the next one is on the weekend of 26th Feb.

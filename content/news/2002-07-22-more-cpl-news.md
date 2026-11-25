@@ -3,8 +3,6 @@ title = "More CPL news"
 date = 2002-07-22T13:51:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 **CPL's final 64 set**  

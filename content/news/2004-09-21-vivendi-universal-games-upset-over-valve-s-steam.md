@@ -3,8 +3,6 @@ title = "Vivendi Universal Games Upset Over Valve's Steam"
 date = 2004-09-21T19:02:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 News that Valve had shipped a release candidate of Half-Life 2 to publisher Vivendi Universal Games (VUG) topped the headlines last week, but meanwhile an ongoing legal battle between Valve and VUG has begun to heat up, as described in some detail in [a story](http://www.gamespot.com/news/2004/09/20/news_6107712.html) on GameSpot.

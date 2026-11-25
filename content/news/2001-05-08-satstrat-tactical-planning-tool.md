@@ -3,8 +3,6 @@ title = "SatStrat tactical planning tool"
 date = 2001-05-08T22:24:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-05"]
 +++
 
 Submitted by Colossus:

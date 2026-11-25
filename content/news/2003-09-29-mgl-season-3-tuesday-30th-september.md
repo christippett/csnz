@@ -3,8 +3,6 @@ title = "[MGL] Season 3: Tuesday 30th September"
 date = 2003-09-29T23:58:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 Tonight's [MGL Playoffs](http://www.mgl.net.nz/) are as follows:

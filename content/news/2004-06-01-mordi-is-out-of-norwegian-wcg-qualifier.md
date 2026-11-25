@@ -3,8 +3,6 @@ title = "Mordi is out of Norwegian WCG Qualifier"
 date = 2004-06-01T11:08:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

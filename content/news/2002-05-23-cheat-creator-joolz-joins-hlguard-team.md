@@ -3,8 +3,6 @@ title = "Cheat creator 'Joolz' joins HLGuard team"
 date = 2002-05-23T13:38:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2002-05"]
 +++
 
 [United Admins](http://www.unitedadmins.com/) reports that 'Joolz', developer of the JoolzOGC cheat (among others) has quit the [JAPS] cheating clan and stopped developing cheats, defecting to join the development team for [HLGuard](http://www.hlguard.com/) , a popular server-side anti-cheat program.  

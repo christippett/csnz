@@ -3,8 +3,6 @@ title = "Schroet Kommando interviews"
 date = 2002-12-02T15:23:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-12"]
 +++
 
 SK's website has some [short interviews](http://www.schroet.com/news.php?id=3624) with SK manager bds and with the new players Brunk and Medion.

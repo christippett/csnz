@@ -3,8 +3,6 @@ title = "CPL Summer Event Aftermath"
 date = 2002-08-05T09:56:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 Thorin has posted his CPL Summer Event Aftermath [here](http://www.gamers.nu/?p=feature&f=57) .  

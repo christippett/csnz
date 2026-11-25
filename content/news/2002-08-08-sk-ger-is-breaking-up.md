@@ -3,8 +3,6 @@ title = "SK.ger is breaking up"
 date = 2002-08-08T09:30:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 No kidding this time...

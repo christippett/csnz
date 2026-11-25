@@ -3,8 +3,6 @@ title = "Counter-Strike 2 revealed"
 date = 2000-11-28T10:57:00+13:00
 authors = ["ToiletDuck"]
 
-[taxonomies]
-archive = ["2000-11"]
 +++
 
 Read more about CS2 @ [http://www.pcgamer.co.uk/news/news_page.asp?news_id=2754](http://www.pcgamer.co.uk/news/news_page.asp?news_id=2754)

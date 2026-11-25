@@ -3,8 +3,6 @@ title = "MGL Premier Playoffs"
 date = 2006-04-25T16:22:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2006-04"]
 +++
 
 ![mglogo.jpg](/images/news/a25ea738da2c.png)  

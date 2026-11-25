@@ -3,8 +3,6 @@ title = "SIGMA moves Christchurch WCG qualifier to Queens Birthday"
 date = 2005-03-15T02:50:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-03"]
 +++
 
 Sigma #5: WCG Christchurch, which was originally planned for Easter Weekend has been moved to Queen's Birthday Weekend. The new date is June 4th - 6th and signups will be reopening soon.

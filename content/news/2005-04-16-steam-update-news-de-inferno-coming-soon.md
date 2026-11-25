@@ -3,8 +3,6 @@ title = "Steam update news: de_inferno coming soon"
 date = 2005-04-16T18:38:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2005-04"]
 +++
 
 **Valve writes:**  

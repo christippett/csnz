@@ -3,8 +3,6 @@ title = "CPL interview and 2 newspaper stories"
 date = 2002-07-29T11:25:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 sexualchocol33t from Domain of Pain is interviewed [here](http://www.clanrdw.com/chocoleet.htm) .

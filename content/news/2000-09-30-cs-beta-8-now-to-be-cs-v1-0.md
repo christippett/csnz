@@ -3,8 +3,6 @@ title = "CS Beta 8 now to be CS v1.0"
 date = 2000-09-30T11:06:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-09"]
 +++
 
 The [official CS site](http://www.counter-strike.net/) reports that there will not be a CS Beta 8 -- the next version of CS will be Counter-Strike v1.0 (which will be retailed in boxed form by Sierra as "Half-Life: Counter-Strike").

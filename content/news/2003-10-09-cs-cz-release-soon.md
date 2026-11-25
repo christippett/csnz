@@ -3,8 +3,6 @@ title = "CS:CZ Release Soon"
 date = 2003-10-09T17:05:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 [![CSNZ_de_dust](/images/news/267f817bb17d.jpg)](http://www.cstrike.co.nz/image.dyn?image=1197,2&desc=de_dust0134.JPG) Time for some good news from Valve! ShackNews has some [new info](http://www.shacknews.com/ja.zz?comments=28718) regarding CS: Condition Zero from Gabe Newell:

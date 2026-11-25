@@ -3,8 +3,6 @@ title = "aTo.xruptince.. The Man behind the keyboard.."
 date = 2007-08-10T15:29:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-08"]
 +++
 
 Just over a week ago from now, it was declared official that four of the five starting line up for Control the Mind Gaming CS 1.6 New Zealand division would remove themselves from the organisation and form a new team. This also included the departure of the CS 1.6 Australian division and all the staffs involved.

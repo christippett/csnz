@@ -3,8 +3,6 @@ title = "Steam Client, HLDS Update Released"
 date = 2004-06-17T16:11:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Cliffe writes:**  

@@ -3,8 +3,6 @@ title = "CPL World Tour Prize Distribution"
 date = 2004-07-24T10:16:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 As promised, the CPL has now released the figures for the CPL $1,000,000 World Tour.  

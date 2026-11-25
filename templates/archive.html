@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+{% set news = get_section(path="news/_index.md") %}
+<section class="post">
+  <div class="post-date-bar">News Archive</div>
+  <div class="post-body">
+    <div class="archive-list">
+      {% set prev_year = 0 %}
+      {% set prev_month = 0 %}
+      {% for page in news.pages | sort(attribute="date") | reverse %}
+      {% if loop.first or page.year != prev_year %}
+      {% if not loop.first %}</ul>{% endif %}
+      <h2 class="archive-year">{{ page.year }}</h2>
+      <h3 class="archive-month">{{ page.date | date(format="%B", timezone="Pacific/Auckland") }}</h3>
+      <ul class="archive-posts">
+      {% elif page.month != prev_month %}
+      </ul>
+      <h3 class="archive-month">{{ page.date | date(format="%B", timezone="Pacific/Auckland") }}</h3>
+      <ul class="archive-posts">
+      {% endif %}
+      <li><a href="{{ page.permalink }}">{{ page.title }}</a></li>
+      {% set_global prev_year = page.year %}
+      {% set_global prev_month = page.month %}
+      {% if loop.last %}</ul>{% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock content %}

@@ -3,8 +3,6 @@ title = "Iconic Australia CS Team calls it quits"
 date = 2006-08-03T21:48:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2006-08"]
 +++
 
 After four and a half years, Australia's most iconic clan Function Zer0 has decided to pull the plug on it's CS team. Along with it, the Function Zer0 name.  

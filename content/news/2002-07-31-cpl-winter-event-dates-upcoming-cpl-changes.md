@@ -3,8 +3,6 @@ title = "CPL Winter Event Dates & Upcoming CPL Changes"
 date = 2002-07-31T13:32:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 The CPL Pentium 4 Winter 2002 Event will run: Wednesday, December 18 through Sunday December 22, 2002.

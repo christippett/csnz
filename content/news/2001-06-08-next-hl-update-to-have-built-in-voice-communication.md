@@ -3,8 +3,6 @@ title = "Next HL update to have built in voice communication!!"
 date = 2001-06-08T19:59:00+12:00
 authors = ["RzA"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 Everyone knows communication is a big part of team-based games. Most people use [Roger Wilco](http://www.rogerwilco.com/) for communication in cs on the Internet, and a few use battlecom. Valve plans an update which could well make both of these programs obsolete when playing HL and HL mods - built in voice communication support. The built in voice communication software (scheduled to be releasd in the hl 1.1.0.7 patch) will require a small amount of bandwidth (should work well with 56k), but they plan to release a high-bandwidth version (with higher phone-quality voice) sometime afterwards.

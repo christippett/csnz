@@ -3,8 +3,6 @@ title = "Netherlands Top Scores at World Cyber Games"
 date = 2004-10-12T11:00:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-10"]
 +++
 
 ![Netherlands Top Scores at World Cyber Games](/images/news/4622ed7fc44a.jpg)

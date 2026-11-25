@@ -3,8 +3,6 @@ title = "Infused to run Wellington WCG qualifier in April"
 date = 2005-03-02T17:45:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-03"]
 +++
 
 [Infused](http://www.infused.net.nz/) has been appointed to run Wellington's [World Cyber Games](http://www.worldcybergames.com/) PC qualifying event from 15-17 April to tie in with the city's Armageddon expo.

@@ -3,8 +3,6 @@ title = "Australasian WCG rights-holders crash, e-Blacks affected"
 date = 2005-09-29T02:01:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-09"]
 +++
 
 ![Australasian WCG rights-holders crash, e-Blacks affected](/images/news/25cc3b5abb46.jpg)

@@ -3,8 +3,6 @@ title = "WHERE IN THE CS WORLD?"
 date = 2007-02-03T18:20:00+13:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-02"]
 +++
 
 COMPETITION: WIN YOURSELF A GPFORUMS CUSTOM TAG

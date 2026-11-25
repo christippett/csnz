@@ -3,8 +3,6 @@ title = "Bonus Map in Steam CS 1.4"
 date = 2002-05-02T15:11:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2002-05"]
 +++
 
 Apparently there was a bonus map included with the [Steam](http://www.steampowered.com/) version of CS 1.4, called **de_piranesi** . The map is not listed in any documentation or in the default mapcycles.

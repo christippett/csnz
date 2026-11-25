@@ -3,8 +3,6 @@ title = "DemoFreak 0.60 BETA"
 date = 2003-10-05T08:43:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 SKPlayer isn't alone any more... [DemoFreak](http://www.clan-it.net/demofreak/) has just been released.  

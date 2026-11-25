@@ -3,8 +3,6 @@ title = "See Manticore's tactics!"
 date = 2003-02-05T00:32:00+13:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-02"]
 +++
 
 Spinal from team Manticore (formerly Team Reality) has posted publicly [their tactics](http://www.gpforums.co.nz/showthread.php?s=&threadid=134019) for the six main competition maps.  

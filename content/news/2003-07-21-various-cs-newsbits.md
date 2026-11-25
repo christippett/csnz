@@ -3,8 +3,6 @@ title = "Various CS Newsbits"
 date = 2003-07-21T17:48:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-07"]
 +++
 
 **First** : [CS Realism Pack 4.1](http://www.csrealism.com/) skinpack is now available. Grab the light (optimized weapon models) or standard version.

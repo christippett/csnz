@@ -3,8 +3,6 @@ title = "SIGMA joins World Cyber Games as NZ competition expands"
 date = 2005-01-15T01:30:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-01"]
 +++
 
 The [South Island Gaming and Multiplayer Association](http://www.sigma.net.nz/) (SIGMA) has entered into a partnership to host two World Cyber Games competitions in the South Island this year as the New Zealand rights holders look to run qualifying tournaments throughout the country.  

@@ -3,8 +3,6 @@ title = "MGL CSS Tuesday 22nd"
 date = 2007-05-21T21:14:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-05"]
 +++
 
 **![http://i23.photobucket.com/albums/b382/HCU/VALVe%20Games/Counter-Strike%20Source/Article%20Banner/CSSBanner.png](/images/news/3bb417b8878b.png)**  

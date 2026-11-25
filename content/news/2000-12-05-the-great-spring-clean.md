@@ -3,8 +3,6 @@ title = "The Great Spring Clean"
 date = 2000-12-05T03:06:00+13:00
 authors = ["WizardofOz"]
 
-[taxonomies]
-archive = ["2000-12"]
 +++
 
 In the light of the absolutely terrible state of the forums of late, [Egor](mailto:sgarner@gameplanet.co.nz) has made me a full admin. It is my mission to be absolutely ruthless on people out of line. I want to restore some decorum and fun to the forums. I have done some spring cleaning - closed, deleted and moved a bunch of threads.

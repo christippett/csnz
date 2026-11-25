@@ -3,8 +3,6 @@ title = "CPL Painkiller Tournament"
 date = 2004-06-09T08:57:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 **Lemming writes:**  

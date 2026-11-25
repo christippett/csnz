@@ -3,8 +3,6 @@ title = "CP Day 3 finished"
 date = 2002-07-23T19:10:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 For CPL Championship Brackets, check out the [CPL](http://www.thecpl.com/register/brackets/) site.  

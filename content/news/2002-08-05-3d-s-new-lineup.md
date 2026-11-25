@@ -3,8 +3,6 @@ title = "3D's New Lineup"
 date = 2002-08-05T09:52:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 Here's the full list of [3D](http://www.team3d.net/) changes from [XS Reality](http://www.xsreality.com/?a=post&id=206412) :  

@@ -3,8 +3,6 @@ title = "CPL Day 3: Update"
 date = 2002-07-24T13:26:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 **Winner's Bracket Final (de_inferno)**  

@@ -3,8 +3,6 @@ title = "Registrations for World Cyber Games 2004 NZ now open!"
 date = 2004-07-21T10:30:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 Gameplanet is excited to announce that registrations are now open for the [World Cyber Games 2004 New Zealand Preliminary](http://www.worldcybergames.co.nz/) .

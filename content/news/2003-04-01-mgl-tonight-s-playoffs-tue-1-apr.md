@@ -3,8 +3,6 @@ title = "[MGL] Tonight's Playoffs, Tue 1 Apr"
 date = 2003-04-01T12:44:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-04"]
 +++
 
 Tonight's [Gameplanet MGL](http://www.mgl.net.nz/) CS tournament games are as follows:

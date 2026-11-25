@@ -3,8 +3,6 @@ title = "Action Pak 5 & CS Fortress Updates"
 date = 2003-05-01T16:12:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-05"]
 +++
 
 Palehorse's updated [Action Pak 5](http://www.csnation.net/actionpak) features new models for players (GIGN, GSG9, Urban, SAS, VIP, Hostage) and weapons (Colt M4a1, MP5 Navy, AK-47, Styer Scout, USP). There's also new hostage sounds, splash screen and console screen. There's pics on the website so you can see what you're getting before you [download Action Pak 5 here](http://www.fileplanet.com/dl.aspx?/counter-strike/csnation/actionpak_5.exe) (48.5MB).  

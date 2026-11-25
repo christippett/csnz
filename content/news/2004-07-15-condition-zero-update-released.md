@@ -3,8 +3,6 @@ title = "Condition Zero update released"
 date = 2004-07-15T15:37:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 **cliffe writes:**  

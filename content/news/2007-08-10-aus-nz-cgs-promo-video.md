@@ -3,8 +3,6 @@ title = "AUS / NZ CGS Promo Video"
 date = 2007-08-10T20:21:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-08"]
 +++
 
 CGS has released a new video for the Australian and New Zealand CGS Qualfiers which features footage from all 4 games.

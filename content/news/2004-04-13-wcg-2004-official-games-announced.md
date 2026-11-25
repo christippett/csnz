@@ -3,8 +3,6 @@ title = "WCG 2004 Official Games Announced"
 date = 2004-04-13T10:32:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-04"]
 +++
 
 The official games for the World Cyber Games 2004 have been announced. The WCG is the computer gaming equivalent of the Olympics, bringing gamers from around the world together to represent their country and compete for cash prizes. This year's WCG will be held in Los Angeles.

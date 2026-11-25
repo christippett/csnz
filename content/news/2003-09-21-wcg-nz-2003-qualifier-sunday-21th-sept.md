@@ -3,8 +3,6 @@ title = "WCG NZ 2003 Qualifier - Sunday 21th Sept."
 date = 2003-09-21T03:28:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 **Spectate on:**  

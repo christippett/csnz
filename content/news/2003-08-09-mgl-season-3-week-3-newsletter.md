@@ -3,8 +3,6 @@ title = "[MGL] Season 3: Week #3 Newsletter"
 date = 2003-08-09T21:42:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-08"]
 +++
 
 Yes, it's [MGL Newsletter #3](http://www.mgl.net.nz/docs/newsletter/News3/mgl_news_3.htm) time...

@@ -3,8 +3,6 @@ title = "More PunkBuster"
 date = 2001-06-13T18:42:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 I have now put the PunkBuster anti-cheat software on [Gameplanet CS (A)](http://www.cstrike.co.nz/servers.php?cstrike.gameplanet.co.nz:27015) as well.

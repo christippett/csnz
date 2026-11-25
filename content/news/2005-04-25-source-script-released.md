@@ -3,8 +3,6 @@ title = "Source Script released"
 date = 2005-04-25T22:40:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2005-04"]
 +++
 
 Finally, the much talked about CS:Source script from [H] nitesystem has been released. Providing **massive** gains in FPS this is a must have for most gamers. Visit the [Halo forums](http://www.gpforums.co.nz/thread/270094/?s=) for more info + download now.

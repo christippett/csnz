@@ -3,8 +3,6 @@ title = "Coin-op Counter-Strike Revealed!"
 date = 2003-04-04T11:46:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-04"]
 +++
 
 From [Spong.com](http://spong.com/index.asp?art=4702) :  

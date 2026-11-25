@@ -3,8 +3,6 @@ title = "EA sponsors Counter-Strike, Need for Speed at WCG national final"
 date = 2005-09-26T11:30:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-09"]
 +++
 
 ![EA sponsors Counter-Strike, Need for Speed at WCG national final](/images/news/25cc3b5abb46.jpg)

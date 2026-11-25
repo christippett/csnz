@@ -3,8 +3,6 @@ title = "Half-Life 2 vs Doom 3"
 date = 2004-09-02T21:56:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 [WhutDuFuk.com](http://www.whutdufuk.com/) have written up a fairly interesting article comparing the technical side of Doom 3 and Half-Life 2.  

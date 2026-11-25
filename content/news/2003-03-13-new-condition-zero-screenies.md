@@ -3,8 +3,6 @@ title = "New Condition Zero Screenies"
 date = 2003-03-13T20:18:00+13:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-03"]
 +++
 
 [Ritual Entertainment](http://www.ritualistic.com/) have released 19 updated Counter-Strike: Condition Zero screenshots [here](http://www.ritualistic.com/screens/cz_01.html) .

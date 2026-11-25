@@ -3,8 +3,6 @@ title = "WCG game rules feedback request"
 date = 2005-02-22T15:27:00+13:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-02"]
 +++
 
 Draft rules for the 2005 World Cyber Games grand final are this week open to feedback and evaluation before being finalised, and organiser ICM is asking for comments to assist in the process.  

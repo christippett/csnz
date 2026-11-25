@@ -2,8 +2,6 @@
 title = "LLLAAAAGGGG"
 date = 2000-01-02T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-01"]
 +++
 
 LLLAAAAGGGG. Yep we are all getting it thanks to BETA5, but [counter-strike.net](http://www.counter-strike.net/) has posted some advice on configuration to help decrease your lag. So head on over and have a read.

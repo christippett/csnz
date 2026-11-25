@@ -3,8 +3,6 @@ title = "HeatoN Audio Interview"
 date = 2003-03-17T15:01:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-03"]
 +++
 
 Here's a 2 minute long [audio interview with HeatoN](http://www.gamers.nu/?p=feature&f=148) (326kb) by Thorin.

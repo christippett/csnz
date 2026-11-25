@@ -3,8 +3,6 @@ title = "CS, 2 years old today!!"
 date = 2001-06-20T12:16:00+12:00
 authors = ["RzA"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 *from [cs.net](http://www.counter-strike.net/) *  

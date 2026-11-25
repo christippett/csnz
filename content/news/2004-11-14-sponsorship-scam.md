@@ -3,8 +3,6 @@ title = "Sponsorship Scam"
 date = 2004-11-14T22:59:00+13:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-11"]
 +++
 
 A quick post before I go to bed (exam tomorrow >.< ).

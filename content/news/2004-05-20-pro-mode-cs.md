@@ -3,8 +3,6 @@ title = "Pro-Mode CS"
 date = 2004-05-20T21:01:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-05"]
 +++
 
 **Lemming writes:**  

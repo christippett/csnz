@@ -3,8 +3,6 @@ title = "WCG goes to Europe"
 date = 2005-08-04T12:43:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2005-08"]
 +++
 
 The World Cyber Games Committee announced today that Monza, Italy famous for its Formula One racing circuit was selected as the host city for the 2006 World Cyber Games Grand Final the world's largest computer and video game festival.

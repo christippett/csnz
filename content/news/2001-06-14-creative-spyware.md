@@ -3,8 +3,6 @@ title = "Creative spyware"
 date = 2001-06-14T19:39:00+12:00
 authors = ["RzA"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 Irate users are accusing Creative Labs, the maker of popular soundcards and music players, of spying on them.

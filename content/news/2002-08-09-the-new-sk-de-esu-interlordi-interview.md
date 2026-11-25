@@ -3,8 +3,6 @@ title = "The new SK.de(!), & esu|interlordi interview"
 date = 2002-08-09T14:13:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 SK.de is active again (sheesh).  

@@ -3,8 +3,6 @@ title = "WCG NZ begins tonight!"
 date = 2003-09-19T15:42:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 The World Cyber Games 2003 New Zealand Qualifier begins tonight at Sonic.Net in Newmarket, Auckland.

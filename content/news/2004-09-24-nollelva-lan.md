@@ -3,8 +3,6 @@ title = "Nollelva LAN"
 date = 2004-09-24T21:36:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 *Taken from [www.ukterrorist.com](http://www.ukterrorist.com/)*  

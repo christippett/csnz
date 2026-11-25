@@ -3,8 +3,6 @@ title = "Interviews Galore!"
 date = 2004-07-30T07:54:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-07"]
 +++
 
 Schroet Kommando have interviewed 6 players from 6 different teams. Good read, so check it out now !  

@@ -3,8 +3,6 @@ title = "'Of Mice And Men' CPL Article"
 date = 2002-08-11T14:22:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 The CPL Summer Event was the focus of a [recent article in Entertainment Weekly](http://csnation.counter-strike.net/image.php?pic=http://www.thecpl.com/press/cpl_ew.jpg&cap=CPL+in+EW) . The article is called "Of Mice And Men" and is in the August 16th issue on page 25.  

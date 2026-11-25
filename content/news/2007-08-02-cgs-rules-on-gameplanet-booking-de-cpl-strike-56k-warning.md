@@ -3,8 +3,6 @@ title = "CGS Rules on Gameplanet Booking & de_cpl_strike [56k Warning]"
 date = 2007-08-02T14:43:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-08"]
 +++
 
 To run CGS rules on the Booking servers the command is exec cgslo3.cfg after you have entered the rcon password

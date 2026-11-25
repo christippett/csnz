@@ -3,8 +3,6 @@ title = "Getting involved ..."
 date = 2000-09-14T20:53:00+12:00
 authors = ["N0_Sex*"]
 
-[taxonomies]
-archive = ["2000-09"]
 +++
 
 It's great, many people in the community have taken it upon themselves to organise these premium events for us, but only a few have been recognised and responded to.  

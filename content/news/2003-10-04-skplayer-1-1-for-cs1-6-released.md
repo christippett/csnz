@@ -3,8 +3,6 @@ title = "SKPlayer 1.1 for CS1.6 Released"
 date = 2003-10-04T00:03:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 bds's [SKPlayer](http://www.schroet.com/skplayer/) demo util v 1.1:  

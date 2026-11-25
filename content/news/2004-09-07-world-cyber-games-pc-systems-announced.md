@@ -3,8 +3,6 @@ title = "World Cyber Games PC Systems Announced"
 date = 2004-09-07T15:33:00+12:00
 authors = ["M"]
 
-[taxonomies]
-archive = ["2004-09"]
 +++
 
 **Special WCG packages available for sale**  

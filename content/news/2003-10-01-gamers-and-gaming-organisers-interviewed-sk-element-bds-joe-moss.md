@@ -3,8 +3,6 @@ title = "Gamers and Gaming Organisers Interviewed - SK, ElemenT, bds, Joe Moss, 
 date = 2003-10-01T02:45:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-10"]
 +++
 
 **Gamer Interviews**  

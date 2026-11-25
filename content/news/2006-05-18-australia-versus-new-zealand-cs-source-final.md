@@ -3,8 +3,6 @@ title = "Australia versus New Zealand CS: Source Final"
 date = 2006-05-18T12:22:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2006-05"]
 +++
 
 **Australia versus New Zealand CS: Source Final**  

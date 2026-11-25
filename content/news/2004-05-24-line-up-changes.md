@@ -3,8 +3,6 @@ title = "Line-up changes"
 date = 2004-05-24T12:43:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-05"]
 +++
 
 **daemon.evo writes:**  

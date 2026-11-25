@@ -3,8 +3,6 @@ title = "Different CS Res Model Comparison Article"
 date = 2002-07-29T18:22:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 You may have seen various people say that running CS at a lower resolution will increase the size of your models, making headshots easier, and that's why the CPL pro-gamers use lower res.

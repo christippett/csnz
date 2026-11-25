@@ -3,8 +3,6 @@ title = "CSNZ Overhaul"
 date = 2002-04-22T15:46:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2002-04"]
 +++
 
 As you can probably see, the CSNZ site has had a long-overdue tune-up. There's four main new features:  

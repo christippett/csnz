@@ -3,8 +3,6 @@ title = "Punkbuster guy interview"
 date = 2001-06-13T00:23:00+12:00
 authors = ["Monza"]
 
-[taxonomies]
-archive = ["2001-06"]
 +++
 
 With [Punkbuster](http://www.punkbuster.com/) being a hot topic at the moment, this [interview](http://csnation.counter-strike.net/features/interviews/punk.html) with the creator of Punkbuster makes good reading....

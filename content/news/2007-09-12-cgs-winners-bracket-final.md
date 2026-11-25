@@ -3,8 +3,6 @@ title = "CGS Winners Bracket Final"
 date = 2007-09-12T17:36:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-09"]
 +++
 
 ![http://images2.ggl.com/images/cgs160.jpg](/images/news/22fa47ef5d9d.jpg)

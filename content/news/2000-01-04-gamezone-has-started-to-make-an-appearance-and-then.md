@@ -2,8 +2,6 @@
 title = "Gamezone has started to make an appearance ( and then..."
 date = 2000-01-04T12:00:00+13:00
 
-[taxonomies]
-archive = ["2000-01"]
 +++
 
 Gamezone has started to make an appearance ( and then disappearance ) again. But even when it was up the GiG servers are still always full. I guess Jetstream is waiting for BETA 5.1 to be released.

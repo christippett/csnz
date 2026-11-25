@@ -3,8 +3,6 @@ title = "America's Army Patch Coming Soon"
 date = 2002-07-10T09:26:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 From the America's Army [FAQ section](http://www.americasarmy.com/ops/news/faqtext.php) :

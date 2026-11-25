@@ -3,8 +3,6 @@ title = "CS Highlight Videos"
 date = 2002-08-05T09:55:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 CS highlight videos are starting to be developed from the CPL Summer frags. Here are some, along with other recent CS highlight movies:  

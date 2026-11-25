@@ -3,8 +3,6 @@ title = "Rest in peace, SpamTin"
 date = 2004-04-09T23:20:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2004-04"]
 +++
 
 It is with great sadness I must report that Leigh Shar, aka **SpamTin** , passed away last night at Auckland hospital.

@@ -3,8 +3,6 @@ title = "Latest CS:CZ News"
 date = 2003-03-23T18:20:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2003-03"]
 +++
 
 Check out [gamehelper.com](http://www/gamehelper.com) 's [interview with Levelord](http://www.gamehelper.com/articles/376.htm) (Ritual Entertainment's co-owner and CS:CZ game designer).

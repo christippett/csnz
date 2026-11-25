@@ -3,8 +3,6 @@ title = "Have you paid?"
 date = 2001-10-18T15:31:00+13:00
 authors = ["Monza"]
 
-[taxonomies]
-archive = ["2001-10"]
 +++
 
 Over a 1000 people have registered, nearly 250 people have paid, for an event that only holds 500. What am I ranting on about?  

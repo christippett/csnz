@@ -3,8 +3,6 @@ title = "eXcellence wins WCG Norway"
 date = 2004-06-18T22:28:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-06"]
 +++
 
 The Norwegian WCG Qualifier finished recently with Clan eXcellence taking out 1st place over team Stellar in the Final. Favourites clan-it only managed to place 3rd.  

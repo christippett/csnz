@@ -3,8 +3,6 @@ title = "Is Half-Life 2 REALLY coming out on Tuesday?"
 date = 2004-08-28T22:43:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-08"]
 +++
 
 [HL2 Fallout's](http://www.hl2fallout.com/) Mr Bond has cleared up the mystery behind a recent post made by Gabe Newell's forum account claiming that Half-Life 2 will be going gold on Tuesday. Here is what has been said.

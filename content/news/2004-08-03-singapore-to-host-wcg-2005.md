@@ -3,8 +3,6 @@ title = "Singapore to host WCG 2005"
 date = 2004-08-03T19:51:00+12:00
 authors = ["Lemming"]
 
-[taxonomies]
-archive = ["2004-08"]
 +++
 
 For the 2005 World Cyber Games, Singapore has been chosen to host the event. It had stiff competition from other international locations, such as Taipei, Milan and Hanover. Singapore was elected as it had the highest score in terms of venue, accessibility, etc.  

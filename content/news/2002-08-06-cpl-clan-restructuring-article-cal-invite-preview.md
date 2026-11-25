@@ -3,8 +3,6 @@ title = "CPL Clan Restructuring Article & CAL Invite Preview"
 date = 2002-08-06T13:48:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 [ShackES](http://www.shackes.com/) has an article called " [CPL Fallout: Phase 1 Complete](http://www.shackes.com/onearticle.x/3891) " detailing the 3D shuffle and a rundown of the rest of the changes that CAL-I clans made last week. There could just be some cynicism here: "The weekend is over, and the 3D player garage sale is over as well."

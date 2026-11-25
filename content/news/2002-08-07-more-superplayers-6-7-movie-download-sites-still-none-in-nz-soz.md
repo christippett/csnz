@@ -3,8 +3,6 @@ title = "More Superplayers 6 & 7 Movie Download Sites (still none in NZ soz)"
 date = 2002-08-07T10:31:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-08"]
 +++
 
 * [Bear Art Homepage](http://www.counter-strike.nu/bear/)

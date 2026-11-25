@@ -3,8 +3,6 @@ title = "Half-Life 1.1.2.0 and CS 1.6 releasing tomorrow!"
 date = 2003-09-10T21:47:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2003-09"]
 +++
 
 Valve have sent word that the latest Half-Life update, including **Counter-Strike 1.6** and a new version of Team Fortress Classic will be releasing tomorrow, approx. **6:00 am** New Zealand time.

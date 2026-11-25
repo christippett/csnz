@@ -3,8 +3,6 @@ title = "HL v1.1.0.1 Patch Out NOW!"
 date = 2000-06-29T09:49:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-06"]
 +++
 
 Go and grab v1.1.0.1:

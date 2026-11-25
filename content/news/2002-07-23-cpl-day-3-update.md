@@ -3,8 +3,6 @@ title = "CPL Day 3 update"
 date = 2002-07-23T13:23:00+12:00
 authors = ["SpamTin"]
 
-[taxonomies]
-archive = ["2002-07"]
 +++
 
 Function Zero from Australia upset No. 11 seed 3D 13-11 on de_cbble, in one of the first matches of double elimination, knocking 3D into the losers bracket.

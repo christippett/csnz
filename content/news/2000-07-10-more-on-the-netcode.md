@@ -3,8 +3,6 @@ title = "More on the Netcode"
 date = 2000-07-10T21:36:00+12:00
 authors = ["Egor"]
 
-[taxonomies]
-archive = ["2000-07"]
 +++
 
 Following on from their two previous articles about the new Half-Life networking code (HL v1.1), GameSurge have an interview with Valve Software senior software engineer Yahn Bernier. Some very interesting stuff, [check it out here](http://www.gamesurge.com/pc/interviews/netcode.shtml) .

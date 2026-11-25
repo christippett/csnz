@@ -3,8 +3,6 @@ title = "CSNZ Booking Servers"
 date = 2007-08-09T10:40:00+12:00
 authors = ["BRW"]
 
-[taxonomies]
-archive = ["2007-08"]
 +++
 
 Just a reminder

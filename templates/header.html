@@ -1,12 +1,17 @@
 <header>
   <a href="{{ config.base_url }}" class="banner">
-    <img src="/images/main-xl2.webp" alt="{{ config.title }}" />
+    <img src="{{ get_url(path="/images/main-xl2.webp") }}" alt="{{ config.title }}" />
   </a>
   <nav>
     <div class="nav-links">
       {% for link in config.extra.nav %}
+      {% if link.url is starting_with(pat="https") %}
+        {% set url = link.url %}
+      {% else %}
+        {% set url = get_url(path=link.url) %}
+      {% endif %}
       <a
-        href="{{ get_url(path=link.url) }}"
+        href="{{ url }}"
         {% if current_path is defined and current_path is starting_with(pat=link.url) %}class="active"{% endif %}
       >{{ link.name }}</a>
       {% endfor %}
@@ -14,6 +19,6 @@
     <div id="now"></div>
   </nav>
   <div class="gp-network">
-    <img src="/images/gpnetwork.webp" />
+    <img src="{{ get_url(path="images/gpnetwork.webp") }}" />
   </div>
 </header>

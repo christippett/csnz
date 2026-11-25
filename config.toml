@@ -11,6 +11,12 @@ compile_sass = true
 build_search_index = true
 exclude_paginated_pages_in_sitemap = "all"
 
+[link_checker]
+# Skip link checking for external URLs that start with these prefixes
+skip_prefixes = [
+    "https://forums.cstrike.co.nz/",
+]
+
 [markdown]
 # Whether to do syntax highlighting
 # Theme can be customised by setting the `highlight_theme` variable to a theme supported by Zola
@@ -18,8 +24,8 @@ exclude_paginated_pages_in_sitemap = "all"
 [extra]
 # Put all your custom variables here
 nav = [
-    { name = "News", url = "/news" , weight = 10 },
+    { name = "News", url = "@/news/_index.md" , weight = 10 },
     { name = "Forums", url = "https://forums.cstrike.co.nz/", weight = 20 },
-    { name = "Servers", url = "/servers", weight = 30 },
-    { name = "Files", url = "/files", weight = 40 },
+    { name = "Servers", url = "@/servers/_index.md", weight = 30 },
+    { name = "Files", url = "@/files/_index.md", weight = 40 },
 ]

@@ -1,2 +1,3 @@
 {% extends "base.html" %} {% block content %} {% set pages = paginator.pages %}
-{% include "partials/post-list.html" %} {% endblock content %}
+{% set ascending = true %} {% include "partials/post-list.html" %} {% endblock
+content %}

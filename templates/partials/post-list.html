@@ -25,11 +25,11 @@
 <div class="pagination">
   <div class="pagination-links">
     {% if paginator.previous %}
-    <a href="{{ paginator.previous }}">&laquo; Newer</a>
+    <a href="{{ paginator.previous }}">{% if ascending %}&laquo; Older{% else %}&laquo; Newer{% endif %}</a>
     {% endif %}
     <span class="pagination-info">Page {{ paginator.current_index }} of {{ paginator.number_pagers }}</span>
     {% if paginator.next %}
-    <a href="{{ paginator.next }}">Older &raquo;</a>
+    <a href="{{ paginator.next }}">{% if ascending %}Newer &raquo;{% else %}Older &raquo;{% endif %}</a>
     {% endif %}
   </div>
 </div>

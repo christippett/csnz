@@ -5,6 +5,8 @@
     <title>{{ config.title }}</title>
 
     <link rel="stylesheet" href="{{ get_url(path='main.css') }}" />
+    {% include "plausible.html" %}
+    {% block head %}{% endblock head %}
   </head>
 
   <body>
@@ -13,10 +15,9 @@
       {% include "sidebar.html" %}
       <main class="content">
         <div class="content-main">
-          {% block content %} {% endblock content %}
+          {% block content %}{% endblock content %}
         </div>
-        {% block rightbar %}{% include "rightbar.html" %}{% endblock
-        rightbar %}
+        {% block rightbar %}{% include "rightbar.html" %}{% endblock rightbar %}
       </main>
     </div>
     {% include "footer.html" %}

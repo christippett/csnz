@@ -1,3 +1,6 @@
-{% extends "base.html" %} {% block content %} {% set pages = paginator.pages %}
-{% set ascending = true %} {% include "partials/post-list.html" %} {% endblock
-content %}
+{% extends "base.html" %}
+{% block content %}
+  {% set pages = paginator.pages %}
+  {% set ascending = true %}
+  {% include "partials/post-list.html" %}
+{% endblock content %}

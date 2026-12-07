@@ -353,6 +353,36 @@ article img[src*="image/gif"] {
     display: inline-block;
 }
 
+.screenshots-table {
+    background-color: var(--color-navyblue);
+    margin: 0 auto;
+    table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: separate;
+        border-spacing: 0.75rem;
+    }
+
+    thead {
+        display: none;
+    }
+
+    td {
+        width: 50%;
+        padding: 0.5rem;
+        text-align: center;
+        vertical-align: top;
+
+    }
+
+    img {
+        width: auto;
+        max-width: 100%;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+}
+
 .pagination {
     border-top: 1px solid #002d59;
     background: #001433 linear-gradient(to bottom, #001738, #000e1f);
@@ -442,5 +472,8 @@ article img[src*="image/gif"] {
                 transparent 4px
             )
             left top / 4px 100% no-repeat;
+    }
+    .screenshots-table {
+      max-width: 60%;
     }
 }

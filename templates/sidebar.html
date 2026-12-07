@@ -2,29 +2,28 @@
   <section>
     <h1>CSNZ</h1>
     <ul>
-      <li><a href="{{ get_url(path='/news/') }}">News</a></li>
+      <li>
+        <a href="{{ get_url(path='/') }}">News</a>
+        <ul>
+          <li><a href="{{ get_url(path='/news/archives.php') }}">Archives</a></li>
+          <li><a href="mailto:toiletduck@cstrike.co.nz">Submit</a></li>
+        </ul>
+      </li>
       <li><a href="https://forums.cstrike.co.nz">Forums</a></li>
       <li><a href="https://discord.gg/0ZQ3riJcnpEMn0nE">IRC Chat</a></li>
-      <li><a href="#">Servers</a></li>
-      <li><a href="#">Files</a></li>
+      <li><a href="{{ get_url(path='/servers.php') }}">Servers</a></li>
+      <li><a href="{{ get_url(path='/files.php') }}">Files</a></li>
       <li><a href="{{ get_url(path='/soapbox/') }}">Soapbox</a></li>
     </ul>
   </section>
   <section>
-    <h1>Gameplanet Network</h1>
+    <h1>Community</h1>
     <ul>
-      <li><a href="https://www.gameplanet.co.nz/">Gameplanet</a></li>
-      <li><a href="https://www.gpforums.co.nz/">GP Forums</a></li>
-      <li><a href="#">GP Downloads</a></li>
-      <li><a href="https://www.overkill.co.nz">GP Store</a></li>
-      <br />
-      <li><a href="https://www.cstrike.co.nz/">Counter-Strike</a></li>
-      <li><a href="https://www.dod.co.nz/">Day of Defeat NZ</a></li>
-      <li><a href="https://www.flf.co.nz/">Front Line Force NZ</a></li>
-      <li><a href="https://www.jdk2.co.nz/">Jedi Knight II NZ</a></li>
-      <li><a href="https://www.ps2.co.nz/">PlayStation 2 NZ</a></li>
-      <li><a href="https://www.nzfortress.co.nz/">NZ Fortress</a></li>
-      <li><a href="https://www.tribes.co.nz/">Tribes NZ</a></li>
+      <li><a href="{{ get_url(path='/clans.php') }}">Clans</a></li>
+      <li><a href="https://steamcommunity.com/groups/CSNZ" target="_blank">Players</a></li>
+      <li><a href="{{ get_url(path='/links.php') }}">Links</a></li>
+      <li><a href="{{ get_url(path='/screenshots.php') }}">Screenshots</a></li>
+      <li><a href="https://maps.cstrike.co.nz/" target="_blank">Mapping</a></li>
     </ul>
   </section>
   <section class="sidebar-badge">
@@ -36,5 +35,19 @@
         alt="Counter-Strike NZ"
       />
     </a>
+  </section>
+
+  <section>
+    <h1>Gameplanet Network</h1>
+    <ul>
+      <li><a href="https://www.gameplanet.co.nz/">Gameplanet</a></li>
+      <li><a href="https://www.gpforums.co.nz/">GP Forums</a></li>
+      <li><a href="#">GP Downloads</a></li>
+      <br />
+      <li><a href="https://www.cstrike.co.nz/">Counter-Strike</a></li>
+      <li><a href="https://www.flf.co.nz/">Front Line Force NZ</a></li>
+      <li><a href="https://www.nzfortress.co.nz/">NZ Fortress</a></li>
+      <li><a href="https://www.ps2.co.nz/">PlayStation 2 NZ</a></li>
+    </ul>
   </section>
 </div>

@@ -12,7 +12,7 @@
   <body>
     {% include "header.html" %}
     <div class="layout">
-      {% include "sidebar.html" %}
+      {% block sidebar %}{% include "sidebar.html" %}{% endblock sidebar %}
       <main class="content">
         <div class="content-main">
           {% block content %}{% endblock content %}

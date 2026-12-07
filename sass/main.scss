@@ -11,7 +11,7 @@
     --color-grey: rgb(187, 189, 191);
     --color-gold: #ced9ab;
     --color-mutedgold: #6b735c;
-    --color-othergold: #949C7B;
+    --color-othergold: #ACB78C;
     --color-orange: #ff6600;
     --color-gray-400: #99a1af;
     --font-sans: "Open Sans", sans-serif;
@@ -158,8 +158,12 @@ nav {
 
 #now {
     display: none;
-    color: var(--color-lighternavy);
-    text-shadow: 1px 1px 0px var(--color-navy);
+    color: color-mix(var(--color-lighternavy) 35%, transparent);
+    text-shadow: 1px 1px 0px color-mix(var(--color-navy) 35%, transparent);
+    cursor: default;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
 }
 
 .layout {
@@ -189,6 +193,15 @@ nav {
         list-style-type: none;
         margin-left: 0.25rem;
         font-size: 0.9rem;
+    }
+    li {
+      line-height: 1.2;
+    }
+    li > ul {
+      margin-left: 1rem;
+      > li {
+        list-style: " - ";
+      }
     }
 
     section {
